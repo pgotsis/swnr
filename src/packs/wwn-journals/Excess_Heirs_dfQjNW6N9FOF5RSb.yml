@@ -1,0 +1,100 @@
+name: Excess Heirs
+folder: ULiE1cn3LfEFzo6n
+sort: 3000000
+pages:
+  - name: Excess Heirs
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Excess Heirs</h1><div>
+
+        <p>While the ruler remains vigorous, they have too many legitimate heirs for the court to
+        comfortably absorb. There’s not enough wealth or power to give the losers a dignified
+        station, or else the losing heirs may expect to be executed, or the heirs are locked in a
+        court-disrupting battle to force their desired outcome. Various heirs might be backed by
+        rival outside powers searching for a convenient catspaw.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cruel but talented crown prince, Scion in league with dark powers, Secretly murderous
+        spare heir</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Capable but hard-pressed candidate, Hapless ruler unable to enforce a choice, Vengeful
+        retainer of a murdered heir</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The ruler desires a Darwinian culling of heirs, The court desperately needs the heirs to
+        cooperate to overcome a threat, Several heirs were formerly unknown</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of a candidate’s illegitimacy, Bribe from an enemy power, Relic meant to eliminate
+        a rival</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Well-fortified home of an heir, Court hall where the factions are well-separated, Ritual
+        occasion of enforced amity</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: AlR6qLISPrWg81bA
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!dfQjNW6N9FOF5RSb.AlR6qLISPrWg81bA'
+_id: dfQjNW6N9FOF5RSb
+_key: '!journal!dfQjNW6N9FOF5RSb'

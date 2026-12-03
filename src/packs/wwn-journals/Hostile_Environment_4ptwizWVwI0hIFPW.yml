@@ -1,0 +1,101 @@
+name: Hostile Environment
+folder: fZLwKYVkEerTLbJK
+sort: 4800000
+pages:
+  - name: Hostile Environment
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Hostile Environment</h1><div>
+
+        <p>Ruins are seldom comfortable, but this one is actively dangerous to those who enter it.
+        Noxious fumes, radiation, magical miasmas, contagious diseases, poisonous liquids, or some
+        other environmental hazard makes progress very risky. Natives are either immune to the peril
+        or have means of negating it. The extreme defensibility of the site may be the reason they
+        continue to lair there.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Sorcerer researching how to weaponize the hazard, Monstrous entity that emits the peril,
+        Vile creature born of the toxic conditions</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Explorer equipped with survival tools, Friendly native guide, Entrepreneur trying to
+        exploit it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The hostile environment also produces a valuable resource, Surrounding locals consider
+        it taboo because the hazard is somehow contagious, The hazard is very recent and the natives
+        still don’t know exactly how to handle it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Protective gear against the hazard, Controls to shut off the hazard in some areas, Loot
+        from hazard-slain intruders or natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Mundane location caked in the hazard, Lair of a hazard-mutated beast, Perilous path that
+        snakes through the hazard</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: uSHkFoAli8bhRZVN
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!4ptwizWVwI0hIFPW.uSHkFoAli8bhRZVN'
+_id: 4ptwizWVwI0hIFPW
+_key: '!journal!4ptwizWVwI0hIFPW'

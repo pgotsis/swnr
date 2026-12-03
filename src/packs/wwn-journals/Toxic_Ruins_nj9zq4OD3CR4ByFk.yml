@@ -1,0 +1,101 @@
+name: Toxic Ruins
+folder: CaiKDruIclfkrr97
+sort: 9000000
+pages:
+  - name: Toxic Ruins
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Toxic Ruins</h1><div>
+
+        <p>There’s a ruin in the area, but it’s poisonous or diseaseinfested. Such a blight may not
+        be immediately obvious, with the effects slowly taking hold the longer an intruder remains.
+        There’s probably something about the ruin that’s attractive to others, and the toxin isn’t
+        quick enough to make plundering an obviously futile effort. In other cases, the toxin might
+        be fast, but there could be some item or magic to resist it.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Toxin-warped beast within, Sorcerer exploring the toxin’s potential, Cruel plunderer
+        using expendable help to loot the site</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Native who knows a cure for the toxin, Explorer trapped within the ruin, Native life
+        form that’s immune to the toxin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The toxin was a healthful atmosphere to the Outsider builder of the ruin, The toxin is
+        radiation or some other invisible poison, The toxin is exuded by the substance or objects
+        that are most valuable in the ruin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Cure or protection from the poison, Incredibly toxic weapon or object, Damaged ancient
+        relic that’s causing the toxic effect</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Eerily barren land around the ruin, Camp full of poisoned explorers, A grove of
+        unnatural life amid the toxic stew</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: nouxhOc71Ooyl1q5
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!nj9zq4OD3CR4ByFk.nouxhOc71Ooyl1q5'
+_id: nj9zq4OD3CR4ByFk
+_key: '!journal!nj9zq4OD3CR4ByFk'

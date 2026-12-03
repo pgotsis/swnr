@@ -1,0 +1,102 @@
+name: Mistreated Blighted
+folder: 7aHzyuep4fTm6Rni
+sort: 5800000
+pages:
+  - name: Mistreated Blighted
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Mistreated Blighted</h1><div>
+
+        <p>Not all Blighted are violent; many are simply cursed with disabilities or mental
+        compulsions implanted in them by their creators. The locals here have a useful kind of
+        Blighted that provides some valuable service; brute labor, companionship, or more awful
+        fates for those with precious organic components. The locals treat them as nothing but
+        expendable chattel, but the Blighted are unable to effectively defend themselves or survive
+        without the support of their tormentors.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bloodless local slaver, Faux-benevolent overseer, Reformer seeking a complete purge of
+        them</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Blighted leader, Troubled local, Native seeking to take over the work niche the Blighted
+        are filling</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The Blighted are emotionally addicted to this kind of servitude, The Blighted could be
+        very dangerous if they got free, Criminals and the unwanted are transformed into the
+        Blighted</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Device that imposes the Blight on a victim, Wealth earned by Blighted suffering, Key to
+        the method used to control the Blighted</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Workhouse full of cruelly-used Blighted, Stately mansion with rigidly-disciplined
+        Blighted servants, Sinister establishment staffed by disposable</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: T4cznuBh0aBCxQei
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!6v63qjHKST340ele.T4cznuBh0aBCxQei'
+_id: 6v63qjHKST340ele
+_key: '!journal!6v63qjHKST340ele'

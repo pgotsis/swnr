@@ -1,0 +1,101 @@
+name: Guild Oligarchy
+folder: 7aHzyuep4fTm6Rni
+sort: 3600000
+pages:
+  - name: Guild Oligarchy
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Guild Oligarchy</h1><div>
+
+        <p>While the community might ostensibly be ruled by some other power, real control lies with
+        the senior members of the local craft and labor guilds. Their decisions have the practical
+        weight of law, and much of their time and effort is spent squeezing out competitors and
+        parceling out economic opportunities in the community. Some guilds might have little or
+        nothing to do with their original trade, and now exist purely as shells for political
+        influence.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Profoundly corrupt guild boss, Ambitious newcomer with brutal methods, Ruthless leader
+        of a guild of criminals</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hard-bitten elder among the workers, Outsider trying to make room here, Reformer seeking
+        to oust the corrupt guild heads</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The guilds have intermarried or entangled themselves with the ostensible rulers, The
+        guilds offer protection from a real or imagined threat, They guilds hate each other only
+        slightly less than the competition</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Priceless symbolic guild regalia, Wealth hidden by the former ruler of the community,
+        Money earned by shady business practices</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Bustling guild hall, Purely decorative ruler’s court, Shabby worker’s housing</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: nAzdFI6yqPXuRU7A
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!8jWVOxbyd6lHGNvM.nAzdFI6yqPXuRU7A'
+_id: 8jWVOxbyd6lHGNvM
+_key: '!journal!8jWVOxbyd6lHGNvM'

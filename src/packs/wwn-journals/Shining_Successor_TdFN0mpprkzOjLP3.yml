@@ -1,0 +1,100 @@
+name: Shining Successor
+folder: ULiE1cn3LfEFzo6n
+sort: 9000000
+pages:
+  - name: Shining Successor
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Shining Successor</h1><div>
+
+        <p>The impending heir to the court is a remarkable figure, gifted with tremendous aptitudes
+        or personal capability. Everyone is convinced they will lead the court to new heights of
+        glory, though existing powers may prefer that glory be postponed indefinitely rather than
+        give up their current posts.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bitter mother of a rival heir, Ruler who refuses to admit their capability, Vengeful
+        former heir who was put aside</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Worried mentor of the successor, Ruler who fears for their successor’s safety, Loyal
+        minion of the successor</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The successor is a genius but has truly horrible traits as well, The successor is being
+        backed by a rival who thinks to use them, The successor’s talents are vast but are precisely
+        the wrong skills for the situation they will face</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Regalia due to the rightful heir, A marvelous work produced by the successor, Proof that
+        the successor has no legitimate claim on rulership</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Salon where the successor shines brilliantly, Site of a grand triumph by the successor,
+        Throne room where the successor gets more attention than the ruler</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NNfzn6GrNvyP8moB
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!TdFN0mpprkzOjLP3.NNfzn6GrNvyP8moB'
+_id: TdFN0mpprkzOjLP3
+_key: '!journal!TdFN0mpprkzOjLP3'

@@ -1,0 +1,101 @@
+name: Inhuman Cooperation
+folder: 7aHzyuep4fTm6Rni
+sort: 4800000
+pages:
+  - name: Inhuman Cooperation
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Inhuman Cooperation</h1><div>
+
+        <p>The locals have a deal with some manner of inhuman power, either remnant Outsiders,
+        eldritch entities, nearby monstrous beings, or some other creature generally feared or hated
+        by humans. It may actually be a peaceful exchange, but more likely it involves acts and
+        sacrifices that other humans would refuse. If not secret, this deal is valuable enough to
+        make the community’s suzerain avert their eyes, or it may be a bargain so old that time has
+        sanctified it to their neighbors.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Sinister overseer of the bargain’s price, Local magnate growing rich off the dark
+        bargain, Alien entity seeking to expand the terms of the deal</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Victim of the bargain’s price, Outside investigator seeking the truth, Inveterate hunter
+        of the entity’s type come to purge the evil</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The bargain is actually reasonably fair and decent, The locals don’t want the bargain
+        but their neighbors profit by it and so force them into it, However bad the creatures are
+        they’re actually better than the human lord</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Valuable alien goods, Wealth offered as a sacrifice, Treasure gained by cooperation</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Secret meeting hall for the creatures, Prosperous front business, Sinister ritual of
+        sacrifice</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: DRq0RjumdJktktNO
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!VZwjuMlU6496Tk4N.DRq0RjumdJktktNO'
+_id: VZwjuMlU6496Tk4N
+_key: '!journal!VZwjuMlU6496Tk4N'

@@ -1,0 +1,101 @@
+name: Ancient Monument
+folder: CaiKDruIclfkrr97
+sort: 600000
+pages:
+  - name: Ancient Monument
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Ancient Monument</h1><div>
+
+        <p>A grand monument to some ancient polity is found here. While its actual meaning and
+        significance may be inscrutable, it’s probably big enough and dramatic enough to dominate
+        the hex, even if it’s collapsed or been defaced by the ages. The remains of the civilization
+        that raised it might be found at its base, along with whatever heirs to it remain. Some
+        monuments still have active enchantments or guardians to prevent defacement.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Zealous modern cultist of the vanished polity, Last bitter heir of them, Vile monster
+        that nests in the monument</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Eager archaeologist, Weary old hereditary keeper of the place, Friendly creature that’s
+        made the monument a home</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The monument is a powerful Working, The monument served a secular or residential
+        purpose, The bulk of the monument is underground or in an extradimensional pocket
+        Iterum</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Costly decorations or ornaments on the monument, The precious core of the work, Ancient
+        offerings made to it by vanished supplicants</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Before some towering megastructure-monument, Amid the cyclopean wreckage of its fall,
+        Secret passages within the monument</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: kqhnJrAmKLvCReDP
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!xwZJGarSFkWiUyjI.kqhnJrAmKLvCReDP'
+_id: xwZJGarSFkWiUyjI
+_key: '!journal!xwZJGarSFkWiUyjI'

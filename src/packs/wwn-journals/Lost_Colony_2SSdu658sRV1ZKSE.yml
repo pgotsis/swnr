@@ -1,0 +1,101 @@
+name: Lost Colony
+folder: fZLwKYVkEerTLbJK
+sort: 6200000
+pages:
+  - name: Lost Colony
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lost Colony</h1><div>
+
+        <p>The ruin was once a colony site for a now-vanished empire or people. Some of these
+        pioneers might still survive within, albeit doubtless in much-changed form, or else their
+        belongings might include objects or relics that would be very valuable today. The modern
+        heirs to this lost domain might still consider the ruin to be their lawful property, and all
+        within it to be theirs.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Degenerate colony leader, Outside conqueror seeking to seize the site, The hideous thing
+        that destroyed the colony</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Confused surviving pioneer-heir, New colonist trying to revive the place, Historian
+        looking for relics</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The colonists claimed to belong to the lost kingdom but were really of a much more
+        sinister group, Local powers quarrel over site access, Something extremely precious was lost
+        here</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Once-commonplace item that is now precious, Ancient wealth of the colonists, Valuable
+        goods they made before they died</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Area decorated in their ancient style, Longabandoned massacre site, Temple to a
+        forgotten god</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: gOgNOUVLBaDDkgpE
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!2SSdu658sRV1ZKSE.gOgNOUVLBaDDkgpE'
+_id: 2SSdu658sRV1ZKSE
+_key: '!journal!2SSdu658sRV1ZKSE'

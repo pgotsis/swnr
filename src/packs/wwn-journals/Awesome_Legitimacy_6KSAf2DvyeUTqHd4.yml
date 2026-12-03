@@ -1,0 +1,101 @@
+name: Awesome Legitimacy
+folder: ULiE1cn3LfEFzo6n
+sort: 600000
+pages:
+  - name: Awesome Legitimacy
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Awesome Legitimacy</h1><div>
+
+        <p>The things that are certain in life are death, taxes, and this court. They are important,
+        they have always been important, and they always will be important. They may wax and wane,
+        but no one in their society can imagine them ever ceasing to exist, and at most the locals
+        can only think of seizing control of the court or compelling its cooperation. Its
+        destruction is unthinkable. It may have absolute control of some critical social function,
+        have members of legendary awe, or be viewed as the personal property of some divinity or
+        godlike entity.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Implacable tyrant consecrated by custom, Manipulator who cloaks his will in the court’s
+        legitimacy, Outsider who’ll ruin the court despite the chaos such a thing would create</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Court member keenly aware of their responsibility, Local haplessly oppressed by the
+        court, Outsider who deals cautiously with the court</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The court really is as indispensable as it seems, The source of its untouchability is
+        weakening, If it goes down it’s taking much of local society with it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Regalia of ancient authority, Dusty deed to a rich property, Wealth of a failed rebel
+        against it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Long-forgotten spare throne room, Ancient archive, Gathering place in use for ages</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 5h136V3MeA4wHeDk
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!6KSAf2DvyeUTqHd4.5h136V3MeA4wHeDk'
+_id: 6KSAf2DvyeUTqHd4
+_key: '!journal!6KSAf2DvyeUTqHd4'

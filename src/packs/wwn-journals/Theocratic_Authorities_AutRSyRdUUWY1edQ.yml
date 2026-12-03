@@ -1,0 +1,101 @@
+name: Theocratic Authorities
+folder: 7aHzyuep4fTm6Rni
+sort: 8600000
+pages:
+  - name: Theocratic Authorities
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Theocratic Authorities</h1><div>
+
+        <p>Religious leaders are influential in almost any community, but here they make up the
+        final authorities. It may be an explicit theocracy, with rule by the clerics of a particular
+        faith, or a temple might be so important and powerful that the official leaders are helpless
+        to resist its will. The locals can be expected to be loyal adherents to the faith, or else
+        the less pious majority is deeply intimidated by the religion’s believers.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Rebel backed by a rival religion, Heretical priest trying to usurp authority, Eldritch
+        being masquerading as a heavenly envoy</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Well-meaning but zealous priest, Insurgent against a wicked theocracy, Harried town
+        leader trying to please the clerics</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The theocrats are divided into struggling factions, The theocracy is the result of the
+        former regime’s complete failure, The priests don’t want to lead but nobody else is
+        acceptable to the people</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Religious relic conferring the right to rule, Precious sacred scripture, Tithe gathered
+        for the temple</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ornate and splendid temple, Shrine room within an ordinary house, Magistrate-priest’s
+        courtroom</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: XRGKHsnTvHZmeDKW
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!AutRSyRdUUWY1edQ.XRGKHsnTvHZmeDKW'
+_id: AutRSyRdUUWY1edQ
+_key: '!journal!AutRSyRdUUWY1edQ'

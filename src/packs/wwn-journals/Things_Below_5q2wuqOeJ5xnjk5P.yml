@@ -1,0 +1,101 @@
+name: Things Below
+folder: fZLwKYVkEerTLbJK
+sort: 9600000
+pages:
+  - name: Things Below
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Things Below</h1><div>
+
+        <p>The ruin delved too deep, or opened too many doors to other realms, and things came
+        boiling out that brought its destruction. Those things may have fallen asleep again, or
+        returned to their realm, or yet remained here waiting for fresh prey. They may come and go
+        based on particular time cycles, or when provoked by certain rituals or activities within
+        the place.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Lovecraftian abomination from below, Alienminded extraplanar conqueror, Cultist leader
+        who reveres these eldritch powers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Historian seeking more truth about the things, Relative of a victim of the things, Eager
+        explorer who doesn’t believe in the things</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The things are associated with monstrous tides of dangerous vermin, The treasures to be
+        had from delving are almost worth the risk, The treasures were actually living things that
+        ruined the place</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Precious object brought from below, The treasure that they were delving up, Wealth left
+        behind by the suddenly-slain natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Interrupted digging site, Vault laden with the wealth of below, Site of sudden terrible
+        ruin</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: K50fr198O4HCT3ks
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!5q2wuqOeJ5xnjk5P.K50fr198O4HCT3ks'
+_id: 5q2wuqOeJ5xnjk5P
+_key: '!journal!5q2wuqOeJ5xnjk5P'

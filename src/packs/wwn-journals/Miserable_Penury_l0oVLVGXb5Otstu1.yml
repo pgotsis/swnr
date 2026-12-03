@@ -1,0 +1,100 @@
+name: Miserable Penury
+folder: 7aHzyuep4fTm6Rni
+sort: 5600000
+pages:
+  - name: Miserable Penury
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Miserable Penury</h1><div>
+
+        <p>Life is hard in the Latter Earth, but it is exceptionally hard here. People are deprived
+        of all but the barest necessities, and even the local gentry are impoverished compared to
+        their peers elsewhere. Something is making the locals stay, however, whether fear of the
+        alternative, hope for a better future, or a stubborn attachment to their ancestral
+        lands.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Rapacious beggar-lord oppressing even poorer lessers, Outsider who’s siphoning off
+        wealth, Brutal gang leader determined to take what they want</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Plucky young entrepreneur, Charitable cleric, Suzerain’s envoy seeking to improve
+        things</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>They could be richer if they abandon a defining cultural tradition, They’re being bled
+        dry by outsiders, They’re hopelessly resigned</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>A stash of wealth that would be minor elsewhere, Desperately needed resources, A
+        cherished relic that had to be sold for survival’s sake</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Miserable slum of shanties, Unprofitable fields, Tavern with only the barest minimum of
+        fare</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: nIRrnIwPqkARtWDu
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!l0oVLVGXb5Otstu1.nIRrnIwPqkARtWDu'
+_id: l0oVLVGXb5Otstu1
+_key: '!journal!l0oVLVGXb5Otstu1'

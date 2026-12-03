@@ -1,0 +1,101 @@
+name: Rigid Hierarchy
+folder: fZLwKYVkEerTLbJK
+sort: 7800000
+pages:
+  - name: Rigid Hierarchy
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Rigid Hierarchy</h1><div>
+
+        <p>Most ruins have little organization, with various groups or lone beasts vying with each
+        other as their strength allows. In this one, however, there is a clear and recognized
+        hierarchy of power and authority, and lesser groups and entities are likely to obey the
+        greater even without an immediate threat of violence. Of course, those same groups are also
+        quite likely to conspire with outsiders to remove their vexations.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Iron-fisted monster lord, Ambitious and scheming chieftain, Secret kingmaker working as
+        a humble minion</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hapless outsider slave, Minion with ambition, Bitter native seeking systemic
+        revenge</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The current leader is the only one holding back the ruin’s denizens from raiding, The
+        groups are being organized by an outside power, The subordinate groups are extremely bitter
+        and restive over the state of affairs</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Treasure used to pay off underlings, Potent artifact used to cow subordinates, Tribute
+        extracted from unwilling inferiors</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Barbarically luxurious throne room, Disciplined and organized watch post, Labor zone
+        where the inferiors toil</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: FyYRsemIyMHCKmVG
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!RpNEDywelhh5AYHr.FyYRsemIyMHCKmVG'
+_id: RpNEDywelhh5AYHr
+_key: '!journal!RpNEDywelhh5AYHr'

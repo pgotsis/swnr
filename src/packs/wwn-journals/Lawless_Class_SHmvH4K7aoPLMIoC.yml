@@ -1,0 +1,99 @@
+name: Lawless Class
+folder: 7aHzyuep4fTm6Rni
+sort: 5000000
+pages:
+  - name: Lawless Class
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lawless Class</h1><div>
+
+        <p>Some class of citizen is either tacitly or explicitly above the law. They may only be
+        subject to punishment for crimes against their own kind, or they may be entirely immune to
+        legal prosecution. In some cases, this immunity may be the product of official indifference
+        rather than high status; some untouchable classes may be considered so lowly that their
+        slaughter of each other isn’t worth punishing unless it inconveniences their betters.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Professionally immune provocateur, Cruelly indulgent elite, Grasping mercantile
+        oligarch</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hapless magistrate, Avenger outside the law, Victim of an unpunishable crime</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The lawless themselves enforce the law, The immune are most dangerous to each other,
+        Special servants of the immune also are immune</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Wealth stolen from a hapless victim, Evidence that an abuser is not legitimately part of
+        the class, Token that grants the bearer the same immunity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Courtroom where some cases are swiftly dismissed, Site of a gaudily obvious exercise of
+        immunity, Shop where the business was ruined by their excesses</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: Zc6oB9ekJwAXV9Cl
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!SHmvH4K7aoPLMIoC.Zc6oB9ekJwAXV9Cl'
+_id: SHmvH4K7aoPLMIoC
+_key: '!journal!SHmvH4K7aoPLMIoC'

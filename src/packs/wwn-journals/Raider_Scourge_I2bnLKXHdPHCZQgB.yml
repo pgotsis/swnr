@@ -1,0 +1,100 @@
+name: Raider Scourge
+folder: 7aHzyuep4fTm6Rni
+sort: 7200000
+pages:
+  - name: Raider Scourge
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Raider Scourge</h1><div>
+
+        <p>Almost every community has some problem with bandits and highwaymen, but this community
+        is seriously plagued with raiders. One or more groups of persistent plunderers are hitting
+        the community repeatedly, and they lack the necessary resources to fend them off or protect
+        all their holdings.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Would-be ruler turned bandit chief, Rival agent backing the bandits, Traitorous native
+        wielding the bandits against their enemies</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Runaway ex-bandit, Embittered victim of their plundering, Merchant desperate for
+        help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The bandits are cooperating with a local power bloc, The bandits are a direct
+        consequence of some local political decision, Mustering military force would have dire
+        political consequences</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Plunder stolen by the bandits, A shipment of some vital good that was waylaid, Evidence
+        of corroborators or informers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Scene of gory slaughter on the road, Burnt farmstead outside the community, Makeshift
+        and dirty bandit camp</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: KeqN75JDXwFNPK3W
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!I2bnLKXHdPHCZQgB.KeqN75JDXwFNPK3W'
+_id: I2bnLKXHdPHCZQgB
+_key: '!journal!I2bnLKXHdPHCZQgB'

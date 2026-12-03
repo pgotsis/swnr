@@ -1,0 +1,100 @@
+name: Desperate Hunger
+folder: fZLwKYVkEerTLbJK
+sort: 1800000
+pages:
+  - name: Desperate Hunger
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Desperate Hunger</h1><div>
+
+        <p>Natives of the ruin just can’t get enough to eat, and their situation or the surrounding
+        area makes it impractical to move somewhere else. Beasts may be extremely aggressive due to
+        hunger, and intelligent natives might fight more for food than gold or glory. Many of the
+        more savage types may have fallen back on cannibalism or hunting other sapients for
+        food.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Obese cannibal chieftain, Native leader who’ll do anything to feed their people,
+        Sorcerer who gives dark nourishment to their servitors</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Starved urchin-native, Anxious group leader wanting to cut a deal, Innovator trying to
+        open up a new food source</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The overpopulation is being resolved by murder, The food-gathering areas were recently
+        blocked off by something, Foodstuffs become toxic or inedible rapidly in the ruin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Cache of preserved food, Key to open new hunting areas, Great treasure that’s viewed as
+        trifling compared to the worth of food</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Pit of cracked and gnawed bones, Cages of meals-to-be, Viciously desperate feeding area
+        for a group</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mq8rkgbOOxXvQ6CV
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!dwubrG9b0FLhljzf.mq8rkgbOOxXvQ6CV'
+_id: dwubrG9b0FLhljzf
+_key: '!journal!dwubrG9b0FLhljzf'

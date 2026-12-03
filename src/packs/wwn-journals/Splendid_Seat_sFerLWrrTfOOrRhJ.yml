@@ -1,0 +1,100 @@
+name: Splendid Seat
+folder: ULiE1cn3LfEFzo6n
+sort: 9200000
+pages:
+  - name: Splendid Seat
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Splendid Seat</h1><div>
+
+        <p>This court operates from a seat of power far beyond the splendor of their peers. It may
+        be some ancient Working full of magical powers and benefits, or an ancestral fortress famed
+        in song and legend, or a complex built around some source of precious material or extracted
+        good. Much of the authority of the court might derive from their control of this seat.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ruler who is relying too heavily on the seat’s benefits, Saboteur seeking to destroy the
+        seat, Hostile entity bound or associated to the seat</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Caretaker of the seat’s benefits, Court member fascinated with the seat’s history and
+        nature, Servant of a line with ancestral ties to the place</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The seat exacts a cost from those who dwell there, The seat’s real power is
+        misunderstood by all save the ruler’s inner circle, The seat is somehow a prison as well as
+        a throne</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to unlocking the seat’s secret powers, Precious relic of a former age, Wealth
+        obtained through the seat’s qualities</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Strange chamber of some long-lost purpose, Hidden room deep within the structure, Grand
+        and magnificent structure embodying the site</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: r5Qg0HsMAwxpwmNx
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!sFerLWrrTfOOrRhJ.r5Qg0HsMAwxpwmNx'
+_id: sFerLWrrTfOOrRhJ
+_key: '!journal!sFerLWrrTfOOrRhJ'

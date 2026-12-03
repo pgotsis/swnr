@@ -1,0 +1,101 @@
+name: Precious Resource
+folder: fZLwKYVkEerTLbJK
+sort: 7000000
+pages:
+  - name: Precious Resource
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Precious Resource</h1><div>
+
+        <p>The ruin generates a resource or serves a function that is valuable to those around it.
+        This may be a direct and literal generation, such as a Deep that still automatically
+        extracts and refines silver, or it may be metaphorical, such as a ruin full of undead who
+        are privy to ancient secrets sought by wizards. Completely purging the ruin of perils would
+        probably somehow ruin the process, or else some greedy outsider would likely have cleaned it
+        out by now.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Grasping outsider treasure-hunter, Monster attracted by the resource, Resource-maker
+        using it to gain sinister influence and power</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Earnest prospector, Luckless official charged with gathering the resource, Desperate
+        fortune-hunter</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The resource is cursed or dangerous, The resource can’t be accessed without some kind of
+        agreement with the natives, The resource is sacred to the ruin’s dwellers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Hidden cache of the resource, Device that extracts it, Ultra-rare refined example of the
+        resource</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Place where the resource is extracted, Fortified zone around the extraction, Vault for
+        the gathered resource</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NU6UNgEDp1ZGPCWk
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Bcsj1VqanDaKcZSW.NU6UNgEDp1ZGPCWk'
+_id: Bcsj1VqanDaKcZSW
+_key: '!journal!Bcsj1VqanDaKcZSW'

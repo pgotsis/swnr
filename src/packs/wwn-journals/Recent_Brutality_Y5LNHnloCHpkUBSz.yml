@@ -1,0 +1,102 @@
+name: Recent Brutality
+folder: ULiE1cn3LfEFzo6n
+sort: 7600000
+pages:
+  - name: Recent Brutality
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Recent Brutality</h1><div>
+
+        <p>Violence is an unfortunate commonplace in many courts, but something happened here
+        recently that was beyond all usual bounds of polite assassination or genteel political
+        execution. Some vast massacre of a whole family line, a berserk slaughter of an unlucky
+        gathering, a humiliating and unthinkable execution of some grandee, or some other dramatic
+        brutality has put everyone on edge and made many start thinking of some previously
+        unthinkable courses of action.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ruler with out-of-control bloodthirst, Spree-killing spymaster, Brutal court member with
+        no one daring to check them</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Heir to a recent victim, Helpless enforcer of the usual norms, Survivor of a recent
+        massacre</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The victims arguably deserved it, The source of the violence is being secretly
+        controlled by a member, Everyone else is about to embrace the new norms of violence if it’s
+        not punished soon</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Device used to enable the killing, Treasure left behind by one of the slain, List of who
+        is to die next</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Haunted site of the killing, Secret memorial to the slain, Unbearably tense court
+        ceremony</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: H8178GsqtodVgK5u
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Y5LNHnloCHpkUBSz.H8178GsqtodVgK5u'
+_id: Y5LNHnloCHpkUBSz
+_key: '!journal!Y5LNHnloCHpkUBSz'

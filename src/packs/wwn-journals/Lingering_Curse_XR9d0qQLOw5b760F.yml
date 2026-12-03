@@ -1,0 +1,102 @@
+name: Lingering Curse
+folder: fZLwKYVkEerTLbJK
+sort: 5800000
+pages:
+  - name: Lingering Curse
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lingering Curse</h1><div>
+
+        <p>The ruin is cursed, and everything in it is somehow tainted or troubled by the
+        malediction. There must be a strong reason for the natives to remain, or else the curse
+        itself induces them to stay. The curse may be the result of some ancient crime, a Working
+        gone wrong, a lost war against a magical foe, or a “blessing” in one age that is less
+        appreciated in the modern day. The curse usually takes some time to trigger on intruders,
+        but it may be induced by certain actions.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Vile sorcerer feeding on the energies, Embittered chieftain hating all uncursed, Hapless
+        victim made a monster by the curse</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Native sorcerer trying to lift the curse, Outside researcher investigating it,
+        Sympathetic native struggling with the curse’s effects</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The curse grants a significant advantage as well as a blight, Those cursed need
+        something here to survive, The curse is a mark of native belonging and viewed as proof of
+        loyalty</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Object that can lift the curse, Precious offering to the gods for mercy, Treasure left
+        by a victim of the curse</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Shrine to some protective god, Curse-warped place of twisted mundanity,
+        Chokingly-blighted place where the curse was first invoked</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: lBuSgNRWugSLP2NY
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!XR9d0qQLOw5b760F.lBuSgNRWugSLP2NY'
+_id: XR9d0qQLOw5b760F
+_key: '!journal!XR9d0qQLOw5b760F'

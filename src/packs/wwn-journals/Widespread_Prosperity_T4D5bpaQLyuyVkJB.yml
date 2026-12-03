@@ -1,0 +1,100 @@
+name: Widespread Prosperity
+folder: 7aHzyuep4fTm6Rni
+sort: 9800000
+pages:
+  - name: Widespread Prosperity
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Widespread Prosperity</h1><div>
+
+        <p>The community is uncommonly rich, not only for the gentry but for the common citizens as
+        well. They may produce a valuable good, oversee precious resource extraction, have special
+        economic favors from the ruler, or simply have inherited a vast body of infrastructure.
+        Their neighbors likely view them with envy, and outside raiders and exploiters find them an
+        ideal target.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cunning raider chieftain, Greedy overlord, Arrogant local ruler over-proud of their
+        wealth</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Local being exploited for their wealth, Agent of the local prosperity’s maintenance,
+        Outside trader trying to make an honest profit</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The prosperity is coming at another community’s cost, Their rivals claim their
+        prosperity is wholly undeserved, The impending end of the prosperity is visible to all</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Casually-stored riches, Device that creates some critical infrastructure, Cache of
+        weapons meant to defend the wealth</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Commoner neighborhood as opulent as that of the gentry of elsewhere, Market full of
+        luxuries, Edifice of unusually advanced infrastructure</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: PGOSbdq6GFDqHQcC
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!T4D5bpaQLyuyVkJB.PGOSbdq6GFDqHQcC'
+_id: T4D5bpaQLyuyVkJB
+_key: '!journal!T4D5bpaQLyuyVkJB'

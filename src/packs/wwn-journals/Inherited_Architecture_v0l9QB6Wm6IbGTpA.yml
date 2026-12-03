@@ -1,0 +1,101 @@
+name: Inherited Architecture
+folder: 7aHzyuep4fTm6Rni
+sort: 4600000
+pages:
+  - name: Inherited Architecture
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Inherited Architecture</h1><div>
+
+        <p>Many of the community’s structures date back to the ancient past and a long-vanished
+        culture. They have unique architectural traits, perhaps being made of some strange substance
+        or with uncanny qualities. The locals find them too useful or too durable to destroy, but
+        the buildings often have unpleasant little surprises in their under-explored corners, and
+        there may be greater structures still buried by long ages beneath the community’s
+        streets.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>A Thing from Below, Outside pillager bent on sacking the structures, Reckless explorer
+        opening up things best left sealed</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Heir to the ancient arts of maintenance, Chief of the local structure guard patrol,
+        Keeper of a particularly useful structure</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The locals mine treasures from the buried depths, The structures were built by
+        Outsiders, They require dark sacrifices to keep functioning</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to unlock a sealed structure, Artifact of the ancient lost people, Map to a hidden
+        structure</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Mundane business in a remarkable building, Ancient structure retrofitted into a
+        habitation, Buried ancient street within a cavern</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: UeFebXvRB2XVO3zi
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!v0l9QB6Wm6IbGTpA.UeFebXvRB2XVO3zi'
+_id: v0l9QB6Wm6IbGTpA
+_key: '!journal!v0l9QB6Wm6IbGTpA'

@@ -1,0 +1,101 @@
+name: Forbidden Romance
+folder: ULiE1cn3LfEFzo6n
+sort: 3600000
+pages:
+  - name: Forbidden Romance
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Forbidden Romance</h1><div>
+
+        <p>Someone in the court is deeply in love with someone they shouldn’t be. It may be a rival
+        from another court, a lowly commoner, an incestuous bond, an attraction to a forbidden
+        demihuman, a fellow court member’s spouse, or a spectacularly horrible person who can only
+        bring them misery. This love may or may not be reciprocated, and it may be an open secret to
+        others.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Unreciprocated lover who won’t take no for an answer, Cruelly manipulative object of
+        affection, Court elder bent on terminating the relationship</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Earnest matchmaker friend, Appealing paramour, Aspiring peacemaker who wants the
+        match</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The reasons for opposing the match are extremely good, The court member is being
+        exploited by the paramour or their manipulators, A rival court member wants the match to go
+        through so the court member will be disgraced</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof that the lover is not what they seem, A gift the enamored should not have given, A
+        token that will legitimize the pairing</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Secret rendezvous spot, Hidden prison for a reluctant lover, Court festival where
+        unacceptable hints are given</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: UtLMZGfg3t6K06lB
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!rZFO0bibQg1IdWdc.UtLMZGfg3t6K06lB'
+_id: rZFO0bibQg1IdWdc
+_key: '!journal!rZFO0bibQg1IdWdc'

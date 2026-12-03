@@ -1,0 +1,102 @@
+name: Arratu Land
+folder: CaiKDruIclfkrr97
+sort: 800000
+pages:
+  - name: Arratu Land
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Arratu Land</h1><div>
+
+        <p>There is a large pocket of arratu at the site, even though it may be too small to show up
+        on the hex map. Such a pocket might be the last remnant of a formerly-great swath, or it
+        could just be a localized tumor created by an Outsider device, a malevolent sorcerer, or a
+        magical disaster. Something about the arratu’s placement likely forces the party to go well
+        out of their way to bypass it safely; it might command a narrow pass or be flanked by
+        dangerous terrain on either side.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Outsider beast within the waste, Half-human marauder chief lairing inside, Crazed
+        Outsider wizard who made the wasteland</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Foolish explorer who tried to cross it, Wretched slave taken by raiders,
+        Not-too-homicidal native</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The wasteland is being contained by a potentiallybreakable object here, Locals know how
+        to get through it safely, It’s a very new wasteland and the locals haven’t adjusted to it
+        yet</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Equipment to survive the hostile atmosphere within, Precious Outsider relic, Wealth
+        seized by raiders from the waste</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Blasted village overrun by alien life, Desolate plain with an unearthly sky above,
+        Lakeshore of a pool filled with a noxious chemical</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: G6lShjWcwumyLdH4
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Jh1tjXSyKirkdW1I.G6lShjWcwumyLdH4'
+_id: Jh1tjXSyKirkdW1I
+_key: '!journal!Jh1tjXSyKirkdW1I'

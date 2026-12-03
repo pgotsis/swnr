@@ -1,0 +1,100 @@
+name: Magical Wonder
+folder: fZLwKYVkEerTLbJK
+sort: 6400000
+pages:
+  - name: Magical Wonder
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Magical Wonder</h1><div>
+
+        <p>An active Working in the site produces some wondrous effect; permanent summer, biological
+        immortality, endless foodstuffs, visions of the future, or some other grand marvel.
+        Unfortunately, it’s so decayed and ill-tuned that all of these wonders come with related
+        serious negative effects and problems, ones that the natives must struggle to deal with.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ancient half-mad keeper of the Working, Sorcerous monster born of the decay, Outsider
+        determined to exploit the Working at any cost</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Adventurer who seeks the Working’s benefits, Researcher who wants its secrets, Sorcerer
+        convinced they can fix the Working</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The objects and benefits it confers don’t exist outside the ruin, It will collapse
+        disastrously if the ruin is seriously damaged, Nearby communities benefit from it and try to
+        keep out intruders</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Device to control the Working’s benefits, Ruined Working parts that are valuable still,
+        Research notes that would allow it to be repaired</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Chamber of dangerous magical fluxes, Sorcerous emission point where the blessing flows
+        forth, Abandoned laboratory where it was made</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 4wJ1IdKrVwqCpMET
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!C2w5ixRPuwJo7xW5.4wJ1IdKrVwqCpMET'
+_id: C2w5ixRPuwJo7xW5
+_key: '!journal!C2w5ixRPuwJo7xW5'

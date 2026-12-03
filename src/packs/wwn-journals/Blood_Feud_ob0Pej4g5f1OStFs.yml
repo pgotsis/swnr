@@ -1,0 +1,99 @@
+name: Blood Feud
+folder: 7aHzyuep4fTm6Rni
+sort: 600000
+pages:
+  - name: Blood Feud
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Blood Feud</h1><div>
+
+        <p>Two or more groups of citizens within the community hate each other. Their neighbors or
+        the local law have kept things from too-overt violence, but members of the groups will
+        constantly interfere with their rivals and cause whatever misery they can get away with.
+        This hate may spring from recent events, or it may be an inherited spite from old
+        wrongs.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Wholly unsympathetic group leader, Schemer seeking to exploit the feud, Ruler going to
+        brutal excess to tamp it down</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Reluctant participant in the feud, Local digging for the real truth of the quarrel,
+        Merchant who'd profit by a new peace</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The groups were formerly the closest of allies, One group is favored by local rulers,
+        One side is getting completely out of hand</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>A treasure the groups are fighting over, Object of exculpating evidence, Lost symbol of
+        peaceful unity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Bloody back alleyway, Sabotaged business, Group-dominated tavern</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: jhrsX7yfqiYzCcIW
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ob0Pej4g5f1OStFs.jhrsX7yfqiYzCcIW'
+_id: ob0Pej4g5f1OStFs
+_key: '!journal!ob0Pej4g5f1OStFs'

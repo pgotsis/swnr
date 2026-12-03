@@ -1,0 +1,101 @@
+name: Awkward Birth
+folder: ULiE1cn3LfEFzo6n
+sort: 800000
+pages:
+  - name: Awkward Birth
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Awkward Birth</h1><div>
+
+        <p>A pregnancy is roiling the court and causing severe problems. It may be that a member is
+        pregnant by the wrong man, or a pairing took place that was shocking to society, or a
+        newly-born heir is showing signs of inherited Blight, or a new heir suddenly excludes a
+        displeased prior incumbent. The court can’t hush it forever, and abortion is either
+        impractical, unacceptable, or too dangerous to the mother. This may not stop certain members
+        from trying.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Elder who would see the problem “solved”, Murderously suspicious husband, Demoted
+        heir</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Naive young lover, Desperate hidden paramour, Worried sire of the unwanted child</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Secret accusations of illegitimacy are being passed through the court, The disgraced
+        husband’s family is enraged, The pregnancy is just a tool the mother is using to get her
+        way</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of the real father, Blackmail material on the court’s leadership, Wealth stolen
+        away by the former presumptive heir</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Nursery much worse-appointed than expected, Prison-like room for the expectant mother,
+        Stronghold estate of the disappointed former heir</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NGtiLmvXmb8hfNu2
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!jalGq9c7wV5wmAKB.NGtiLmvXmb8hfNu2'
+_id: jalGq9c7wV5wmAKB
+_key: '!journal!jalGq9c7wV5wmAKB'

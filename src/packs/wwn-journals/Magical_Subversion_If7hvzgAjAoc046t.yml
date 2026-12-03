@@ -1,0 +1,101 @@
+name: Magical Subversion
+folder: ULiE1cn3LfEFzo6n
+sort: 5600000
+pages:
+  - name: Magical Subversion
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Magical Subversion</h1><div>
+
+        <p>Some member of the court is under magical influence by another, be it an outside enemy or
+        internal rival. It may be mind-bending sorcery, a persistent magical curse, or an arcane
+        blessing that will last only so long as they cooperate. The culprit has some means of
+        ensuring this subversion is not easily detected, either through occult arts or simply
+        ensuring that others never get curious enough to look for such things.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Harmless-seeming member who’s a secret mage, Mercenary sorcerer hired by rivals, Court
+        favorite who induces that affection with magic</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Suspicious local mage, Relative with suspicions but no proof, Victim of uncharacteristic
+        behavior by the subverted member</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The subversion is part of a known and accepted enchantment on the target, They’ll die or
+        suffer horribly if the subversion is lifted, They’re consciously cooperating with the
+        subverter</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Charm to lift the curse or mindbending, Proof of magical interference, The artifact
+        being used to subvert the target</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Out-of-place location to find the target, Site that’s recently been changed to fit their
+        new demands, Sinister lair where the enchantment was wrought</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: BPZhkUYCIS9M7RCj
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!If7hvzgAjAoc046t.BPZhkUYCIS9M7RCj'
+_id: If7hvzgAjAoc046t
+_key: '!journal!If7hvzgAjAoc046t'

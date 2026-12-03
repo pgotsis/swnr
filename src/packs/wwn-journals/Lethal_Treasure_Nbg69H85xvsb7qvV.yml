@@ -1,0 +1,100 @@
+name: Lethal Treasure
+folder: fZLwKYVkEerTLbJK
+sort: 5400000
+pages:
+  - name: Lethal Treasure
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lethal Treasure</h1><div>
+
+        <p>The ruin has or produces a very valuable good, but that good is somehow extremely
+        dangerous to acquire or possess. It may be toxic, or cursed, or the acquisition process may
+        be predictably lethal. This danger may be the result of the creatures who create the good,
+        the guardians that watch over it, or the surrounding locals who kill “smugglers” or
+        “profaners” with zeal.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Monstrous beast that produces the good, Ancient construct guardian, Cruel tyrant who
+        forces victims to make or acquire the good</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Desperate young adventurer, Native goodmaker trying to avoid disaster, Victim of the
+        good’s hazards</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Extended exposure to the good is harmful, The good is useful but somehow morally dubious
+        in its production or nature, The good needs to be specially processed to make it safe</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Large cache of unrefined good, Object to nullify or cure the good’s danger, Loot lost in
+        an unsuccessful attempt to buy the good</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Hellish processing or production area, Tightlyguarded vault of the good, Area made toxic
+        by the good’s effects</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 9yqyIZFlm0tp2dS1
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Nbg69H85xvsb7qvV.9yqyIZFlm0tp2dS1'
+_id: Nbg69H85xvsb7qvV
+_key: '!journal!Nbg69H85xvsb7qvV'

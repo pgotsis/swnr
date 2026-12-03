@@ -1,0 +1,101 @@
+name: Decrepit Structure
+folder: fZLwKYVkEerTLbJK
+sort: 1600000
+pages:
+  - name: Decrepit Structure
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Decrepit Structure</h1><div>
+
+        <p>The ruin is falling apart, and is actively dangerous to its inhabitants. Navigating
+        between areas may require careful progress, extensive rope and piton work, or avoidance of
+        certain obvious-but-hazardous routes. Native inhabitants may have adapted to the hazards or
+        they might be newcomers who are learning the hard way. Some areas in the ruin might provoke
+        a general collapse if they are significantly damaged.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Outside plunderer with no care for the consequences, Outsider actively trying to destroy
+        the place, Berserk native trying to repair things</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Refugee forced to live there, Native dweller seeking help to fix things, Architectural
+        researcher</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Valuable materials can be looted by those indifferent to the increasing instability, The
+        collapse would reveal or unleash a terrible thing, Many places in it can only be visited
+        once</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Resources that can repair the damage, Precious loot that will destabilize the place if
+        taken, Treasure revealed by a structural collapse</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Creaking bridge or gantry, Room with numerous holes in the floor, Tower leaning at a
+        drunken angle</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ihLRz5QGPdY6sO5B
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!aIQNCD33n68FiHDF.ihLRz5QGPdY6sO5B'
+_id: aIQNCD33n68FiHDF
+_key: '!journal!aIQNCD33n68FiHDF'

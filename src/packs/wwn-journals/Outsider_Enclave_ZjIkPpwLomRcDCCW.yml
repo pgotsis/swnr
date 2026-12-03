@@ -1,0 +1,101 @@
+name: Outsider Enclave
+folder: CaiKDruIclfkrr97
+sort: 6200000
+pages:
+  - name: Outsider Enclave
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Outsider Enclave</h1><div>
+
+        <p>A group of surviving Outsiders dwells in the area, a remnant of their former age of rule.
+        They may rely on stealth or great isolation to preserve their numbers, or they might just be
+        able to kill anyone who gets too close. The enclave is unlikely to have real ambitions of
+        expansion or else it would have been wiped out by now, but it may preserve ancient relics or
+        fell powers that could wreak havoc if used recklessly.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bitterly vengeful Outsider leader, Human traitor in league with the enclave, Hideous
+        thing unleashed by the enclave</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Outsider who sees profit in the PCs, Naively xenophilic human, Victim of Outsider
+        raids</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The Outsiders want something that isn’t necessarily antagonistic to the PCs, They’ve
+        only recently awoken from stasis or temporal displacement and are still exploring, They’re
+        masquerading as a human group or have one as a front</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Potent alien relic, Treasure collected from human thralls, Precious regalia of an alien
+        king</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Fetid Outsider nest with a noxious atmosphere, Eerie abandoned ruins of their former
+        day, Maintained shrine to an Outsider god</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: Ggx6pjkVY8UkiNh8
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ZjIkPpwLomRcDCCW.Ggx6pjkVY8UkiNh8'
+_id: ZjIkPpwLomRcDCCW
+_key: '!journal!ZjIkPpwLomRcDCCW'

@@ -1,0 +1,100 @@
+name: Bad Neighbors
+folder: 7aHzyuep4fTm6Rni
+sort: 400000
+pages:
+  - name: Bad Neighbors
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Bad Neighbors</h1><div>
+
+        <p>The community has a conflict with a neighboring community. This usually isn't part of a
+        larger war, but is instead a personal animosity between them. It may be the community has
+        suffered at their enemy's hands, or they may have been the ones applying the suffering.
+        Constant low-level skirmishes and troublemaking go on between the two.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Foreign lord profiting by the quarrel, Bitter zealot who demands violent action, Real
+        culprit seeking to hide their offense</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Despairing peacemaker of a shared faith, Local with family from the rival, Frustrated
+        but helpless ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>One side seems at fault but is actually less blameworthy, The rulers of both use the
+        quarrel to distract their populace, It was a minor dispute that is spiraling out of
+        control</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of the culprit's guilt, Weapons cache meant to start real bloodshed, Treasure that
+        would erase the cause of the dispute</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Dangerous no-man's-land between the communities, Burnt home of a sympathizer, Religious
+        festival turned into a semi-riot</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ibOgvYk2TwH5efvU
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!STNUTczaEP3qC46c.ibOgvYk2TwH5efvU'
+_id: STNUTczaEP3qC46c
+_key: '!journal!STNUTczaEP3qC46c'

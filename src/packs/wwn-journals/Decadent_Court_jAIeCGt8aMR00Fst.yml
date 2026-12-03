@@ -1,0 +1,102 @@
+name: Decadent Court
+folder: ULiE1cn3LfEFzo6n
+sort: 2200000
+pages:
+  - name: Decadent Court
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Decadent Court</h1><div>
+
+        <p>The court is too absorbed in their pleasures and indulgences. Their cooperation is
+        purchased with coin or flesh, their disports grow ever more costly and excessive, and even
+        the minor members are getting accustomed to shameful enjoyments. Their power is being turned
+        toward facilitating their membership’s appetites rather than fulfilling whatever role got
+        them their status in the first place.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Jaded and sensation-starved ruler, Cruel panderer for the court’s hungers, Monstrous
+        entity that sponsors or encourages vice</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Escaped would-be subject, Inquisitive outside investigator, Frustrated native in need of
+        the court’s execution of its duty</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The court’s leadership is uninvolved and using the vices to blackmail and control their
+        underlings, The court’s trying to spread its vices in its own social stratum and profit
+        accordingly, A faction is taking things much too far even for their brethren and involving
+        occult powers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Debt-slave contracts, Hideous but precious idol or art object, Valuable drug made from
+        slaves</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Debauched salon, Court public hall made sinister, Pit where the human chattel are
+        kept</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: eX4B8o7ZNiVAx2Yl
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!jAIeCGt8aMR00Fst.eX4B8o7ZNiVAx2Yl'
+_id: jAIeCGt8aMR00Fst
+_key: '!journal!jAIeCGt8aMR00Fst'

@@ -1,0 +1,100 @@
+name: Twisted Fauna
+folder: CaiKDruIclfkrr97
+sort: 9400000
+pages:
+  - name: Twisted Fauna
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Twisted Fauna</h1><div>
+
+        <p>The fauna in the area has been warped by some power, and is now dangerous to other forms
+        of life. A lingering curse may have twisted the beasts, as might have ancient
+        techno-sorcerous waste, Outsider manipulation, half-faded arratus, mad wizardry, religious
+        cult manipulation, or ancient artistic goals. The beasts probably have some unifying
+        characteristic or trait imbued by the process that warped them.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Savage beast-tamer, Hideously intelligent godbeast, The mad power that warped the beasts
+        in the first place</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Native trying to cope with the fauna, Hunter determined to bag one, Scholar trying to
+        find the cause of the change</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The beasts are very useful or valuable in some way, The beasts were once humans, The
+        beasts masquerade as normal animals</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Loot of a victim of the beasts, The thing that changed them is a treasure itself, Trove
+        coincidentally located in their territory</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Fetid lair of the beasts, Grove scarred by their activities, Tainted site that birthed
+        them</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: M05bDzg0pjvj8Aho
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!MbZZaeupmFJxrFhW.M05bDzg0pjvj8Aho'
+_id: MbZZaeupmFJxrFhW
+_key: '!journal!MbZZaeupmFJxrFhW'

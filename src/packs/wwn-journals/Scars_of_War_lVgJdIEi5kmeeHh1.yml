@@ -1,0 +1,99 @@
+name: Scars of War
+folder: 7aHzyuep4fTm6Rni
+sort: 7800000
+pages:
+  - name: Scars of War
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Scars of War</h1><div>
+
+        <p>The community is still bloodied by a recent violent conflict. A crushing bandit raid, a
+        lost siege, getting caught at the periphery of a major battle, or some other calamity has
+        inflicted severe damage on the place. Some communities may suffer a longer-term version of
+        this, their youths lost in a grinding, endless battle against some perpetual threat.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Savage tyrant left over from the fight, Outsider taking advantage of their weakness,
+        Native driven to extremes by their losses</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Bedraggled survivor, Outsider who’s come to help, Relative of someone lost in the
+        battle</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The damage was mostly taken by one group, The losses have thrown the old social order
+        into chaos, The locals are desperate to make the losses “worth it”</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Plunder taken during the fight, Wealth left behind by the dead, A cache of treasure
+        concealed by looters</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Damaged half-occupied house, Burnt-down civil structure, Fields pocked with torched
+        cottages</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: urRFhQCpbE2ip2zc
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!lVgJdIEi5kmeeHh1.urRFhQCpbE2ip2zc'
+_id: lVgJdIEi5kmeeHh1
+_key: '!journal!lVgJdIEi5kmeeHh1'

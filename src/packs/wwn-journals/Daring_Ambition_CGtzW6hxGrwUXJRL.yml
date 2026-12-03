@@ -1,0 +1,101 @@
+name: Daring Ambition
+folder: ULiE1cn3LfEFzo6n
+sort: 1800000
+pages:
+  - name: Daring Ambition
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Daring Ambition</h1><div>
+
+        <p>The court has a grand ambition which is driving its actions, and it’s making a major bet
+        on its ability to achieve its goal. Failure will mean catastrophe for the court, while
+        success promises great rewards. Not all the members of the court are necessarily sharing the
+        same risks and potential payoff, however, and some may be paying more than they’d ever
+        profit.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Megalomaniacal leader, Well-meaning but hopelessly optimistic ruler, Secret manipulator
+        driving the ambition</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Sympathetic necessary sacrifice for the cause, Court member struggling to do their
+        share, Ally who’d profit if the court succeeded</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The court thinks the ambition is one thing but the leadership knows it’s another, The
+        ambition’s success would be a poisoned gift, A faction plans to monopolize the benefit or
+        shift all the loss</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Critical material for the ambition, Costly remnants of a failed effort, A valuable
+        result of progress in the ambition</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Enterprise or establishment dedicated to the cause, Newly-constructed edifice, Hall
+        optimistically prepared to celebrate victory</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: GuLAD9cUqbl06wpx
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!CGtzW6hxGrwUXJRL.GuLAD9cUqbl06wpx'
+_id: CGtzW6hxGrwUXJRL
+_key: '!journal!CGtzW6hxGrwUXJRL'

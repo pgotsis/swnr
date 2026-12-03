@@ -1,0 +1,100 @@
+name: Hidden Ruler
+folder: 7aHzyuep4fTm6Rni
+sort: 4000000
+pages:
+  - name: Hidden Ruler
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Hidden Ruler</h1><div>
+
+        <p>While the community has a public leader, the real authority is hidden from outsiders.
+        This ruler may draw their authority from rationales unacceptable to outsiders, they may have
+        cowed the public authority into obedience, or they may have a mutually beneficial private
+        arrangement with the official ruler.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Secret cult-backed leader, Nefarious agent of an enemy power, Minor functionary who is
+        actually the hidden master</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Frustrated outside authority, Local seeking better government, Victim of the hidden
+        leader’s will</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Most people know that the real authority is concealed, The hidden ruler is a mortal
+        enemy of the legitimate authority, The hidden ruler’s effective authority is over a large
+        affiliated group rather than the whole community</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Information on the hidden government, Bribe money paid to the public authority,
+        Blackmail material on important locals</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Unassuming tavern that’s a secret headquarters, Tense court of the official ruler,
+        Hidden site where the secret government meets</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 9fPaGl1g2cVvW80X
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!iHGdjal3cl7M7MRh.9fPaGl1g2cVvW80X'
+_id: iHGdjal3cl7M7MRh
+_key: '!journal!iHGdjal3cl7M7MRh'

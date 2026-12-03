@@ -1,0 +1,102 @@
+name: Monster Forge
+folder: fZLwKYVkEerTLbJK
+sort: 6600000
+pages:
+  - name: Monster Forge
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Monster Forge</h1><div>
+
+        <p>The ruin somehow creates a particular type of monster by its simple existence. It might
+        be an ancient spawning-pit for Blighted, a cloning facility gone berserk, an ancient
+        agricultural complex with feral livestock, an open portal to an Iterum of monsters, a source
+        of very infectious monster-creating plagues, or something in that vein. These monsters
+        probably infest the surrounding area, unless something about their nature requires them to
+        stay close to the ruin.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Alpha monster of the horde, Sorcerous would-be tyrant over the creatures, Terrible
+        anomaly-beast that’s even worse than usual</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Victim of a monstrous rampage, Grim monsterhunter trying to hold back the tide, Local
+        lord overcome by the wave</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The ruin has only recently started to belch forth the creatures, The monsters capture
+        humans to make more of their kind, The monsters were once slaves or servants but have now
+        broken free</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Implement meant to destroy or control them, Plunder brought back by raiding creatures,
+        Treasures lost by slain adventurers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Frenetic chamber of ever-blossoming life, Overcrowded living quarters, Re-purposed
+        ancient chamber</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: kXzfzbriw9Dh0XdM
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!IEaPuxkvbH1YyVjk.kXzfzbriw9Dh0XdM'
+_id: IEaPuxkvbH1YyVjk
+_key: '!journal!IEaPuxkvbH1YyVjk'

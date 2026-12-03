@@ -1,0 +1,100 @@
+name: Distant Gate
+folder: fZLwKYVkEerTLbJK
+sort: 2200000
+pages:
+  - name: Distant Gate
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Distant Gate</h1><div>
+
+        <p>The ruin is connected to some interesting distant location, either through a magical
+        gate, a portal of ancient technology, forgotten tube-cars in underground tunnels, or a more
+        mundane hidden passage into an otherwise inaccessible place. The natives may know about and
+        exploit this quality, or the gate may be sealed until some particular procedure or object is
+        used to activate it.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Guardian of the gate, Hostile entity from the other side, Intruder determined to unlock
+        the gate</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hapless intruder from the other side, Native gate-guide, Explorer seeking a route to the
+        gate’s destination</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The gate was sealed for a very good reason, The gate is one-way, Activating the gate
+        risks destroying the ruin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to activate the gate, Codes to control its destination, Treasure from the far side
+        of it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Mysterious transit-chamber with symbolism related to the destination, Room with objects
+        or remains related to the destination, Dangerously energetic gate room</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: nU9UCmqb7xau3ray
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!xdiABio9E52GZmUC.nU9UCmqb7xau3ray'
+_id: xdiABio9E52GZmUC
+_key: '!journal!xdiABio9E52GZmUC'

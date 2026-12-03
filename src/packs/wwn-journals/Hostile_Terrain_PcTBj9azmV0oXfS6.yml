@@ -1,0 +1,100 @@
+name: Hostile Terrain
+folder: 7aHzyuep4fTm6Rni
+sort: 4200000
+pages:
+  - name: Hostile Terrain
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Hostile Terrain</h1><div>
+
+        <p>The community is surrounded by dangerous terrain: miasmatic swamps, perilous crevasses,
+        radioactive badlands, a pocket of arratu, or some other harmful topography. The community
+        might prefer the defensive potential of the terrain here, or have found a precious resource
+        worth the danger. The terrain might have formed at some time since the founding, with the
+        citizens struggling to make terms with the new danger.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bandit chief hiding in the terrain, Monstrous leader in the badlands, Local who’s made a
+        secret deal with the terrain’s vile inhabitants</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Canny badland guide, Innocent researcher eager to explore, Grizzled chief engineer of
+        the community’s anti-terrain measures</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The terrain is growing somehow, The terrain offers some special profit as well as
+        danger, The community is being crushed by the terrain</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Treasure lost within the terrain, Device that generates or protects against the terrain,
+        Precious resource found within the terrain</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Edge of the community overtaken by the environment, Building fortified against the
+        terrain, Tavern favored by terrain guides and explorers</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: dw26wmCtFHRNpa40
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!PcTBj9azmV0oXfS6.dw26wmCtFHRNpa40'
+_id: PcTBj9azmV0oXfS6
+_key: '!journal!PcTBj9azmV0oXfS6'

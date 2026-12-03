@@ -1,0 +1,101 @@
+name: Dungeon Heart
+folder: fZLwKYVkEerTLbJK
+sort: 2400000
+pages:
+  - name: Dungeon Heart
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Dungeon Heart</h1><div>
+
+        <p>The ruin’s physical integrity is bound with a particular creature or object within the
+        site, and if it is destroyed or removed the place will collapse. If the destruction is
+        immediate, this danger should be clearly conveyed to the players unless the GM wants to risk
+        a rapid campaign end. This relationship may be derived from an ancient magical curse, a
+        sympathetic unity of magical power, or ancient self-destruct security mechanisms.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Outsider determined to kill or steal the heart, A heart-creature that would be very
+        convenient or satisfying to kill, Native holding the heart hostage to force obedience</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Guardian of the heart, Native eager to warn outsiders of the truth, Explorer with dire
+        suspicions</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The “destruction” is metaphorical or societal in nature, Only a specific part of the
+        ruin will be destroyed, No one involved realizes that it will cause a somewhat slow-motion
+        destruction</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Device that will undo the link, The precious object that is the heart, Relic to control
+        the linked things</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Chamber where the heart’s connection is visible, Place that shifts in sympathy to the
+        heart, Damaged room reflecting damage to the heart</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 1pstXvmUwH2166Le
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!i7poDrJmWon6aFii.1pstXvmUwH2166Le'
+_id: i7poDrJmWon6aFii
+_key: '!journal!i7poDrJmWon6aFii'

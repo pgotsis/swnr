@@ -1,0 +1,100 @@
+name: Failed Intrusion
+folder: fZLwKYVkEerTLbJK
+sort: 2800000
+pages:
+  - name: Failed Intrusion
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Failed Intrusion</h1><div>
+
+        <p>The ruin recently experienced a serious incursion of outsiders, whether adventurers,
+        bandits, government forces, angry villagers, or other hostiles. These intruders were
+        repulsed, perhaps with significant loss of native life, and the ruin was considerably
+        disrupted by the fighting. Important native leaders might have been killed or wounded,
+        treasures might have been looted, or slaves and hostages might’ve been taken.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Desperate intruder leader still in the ruin, Bloodthirsty native leader craving
+        vengeance, Dead leader’s heir full of terrible ideas</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Sympathetic intruder or native survivor, Escaped slave, Vengeful relative of the
+        dead</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The intruders are too desperate to have entirely given up, The two sides basically
+        ruined each other, Outsiders have entered to take advantage of the chaos</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Useful relic lost by the intruding forces, Stolen treasure of the natives, Tribal
+        treasure now inaccessible due to the chief’s death</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Site of a hideous battle, Larder where the dead intruders are being kept, Local beast
+        lair full of dragged corpses</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: XQJw2QeH7VkXaJXi
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!vHdIvT6o84WcDGSo.XQJw2QeH7VkXaJXi'
+_id: vHdIvT6o84WcDGSo
+_key: '!journal!vHdIvT6o84WcDGSo'

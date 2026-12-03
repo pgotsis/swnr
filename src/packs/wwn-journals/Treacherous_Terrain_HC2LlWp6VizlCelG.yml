@@ -1,0 +1,101 @@
+name: Treacherous Terrain
+folder: CaiKDruIclfkrr97
+sort: 9200000
+pages:
+  - name: Treacherous Terrain
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Treacherous Terrain</h1><div>
+
+        <p>A stretch of this area is naturally treacherous and dangerous in its terrain. It may be
+        prone to sinkholes, mudslides, avalanches, quicksand, explosive flora, magical eruptions,
+        boiling geysers, plunging crevasses, or falling stones. This terrain should block the path
+        toward some interesting site or desired destination, or else the party likely has no reason
+        not to simply turn around or go around it.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Malevolent nature-spirit of the place, Vile outcast who lairs amid the terrain,
+        Monstrous beast native to the dangerous area</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Native guide who knows a way through, Explorer fascinated by the terrain, Traveler
+        forced to find a way through</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The perils manifest on a particular little-known schedule, The perils sometimes uncover
+        lodes of valuable materials, The perils are an accidental legacy of an ancient
+        malfunction</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Map of the safe way through, Device to protect against the peril, Ancient treasure
+        hidden within the peril</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Small safe zone inside the terrain, Ruined road or path amid the peril, Site of a camp
+        destroyed by the peril</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 2VUy6dzMvntu3WAm
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!HC2LlWp6VizlCelG.2VUy6dzMvntu3WAm'
+_id: HC2LlWp6VizlCelG
+_key: '!journal!HC2LlWp6VizlCelG'

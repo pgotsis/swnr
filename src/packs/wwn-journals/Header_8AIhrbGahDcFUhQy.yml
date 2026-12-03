@@ -1,0 +1,37 @@
+name: Header
+folder: CaiKDruIclfkrr97
+sort: 0
+pages:
+  - name: Header
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: <div></div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 8qkHKl6lJ569ARHO
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!8AIhrbGahDcFUhQy.8qkHKl6lJ569ARHO'
+_id: 8AIhrbGahDcFUhQy
+_key: '!journal!8AIhrbGahDcFUhQy'

@@ -1,0 +1,100 @@
+name: Cadet Branches
+folder: ULiE1cn3LfEFzo6n
+sort: 1200000
+pages:
+  - name: Cadet Branches
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Cadet Branches</h1><div>
+
+        <p>The authority of the court is somewhat splintered, with multiple cadet branches of the
+        family, enterprise, or department having their own share of its power. These branches are
+        likely to struggle over control of the main court, with some of them perhaps preferring the
+        court’s dissolution rather than allowing a hated rival to gain control of it.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Disgraced scion with a plan for revenge, Ruler who hates a particular branch, Scheming
+        leader of a minor branch</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Bastard offspring seeking recognition, Visionary from a cadet branch, Rightful leader
+        denied their place</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>One “cadet” branch actually has a right to rule but is too weak to claim it, The main
+        court plays the branches against each other, Outside rivals want the court to remain
+        splintered</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of a branch’s illegitimacy, Bribe paid to get a branch to cooperate, Blackmail
+        material on the main court’s ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ostentatious branch estate, More modest but far older main estate, Court hall with
+        places for all the branches</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: rnmWGCIXm1FcSwu2
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!1jcc4d0js1MGVudO.rnmWGCIXm1FcSwu2'
+_id: 1jcc4d0js1MGVudO
+_key: '!journal!1jcc4d0js1MGVudO'

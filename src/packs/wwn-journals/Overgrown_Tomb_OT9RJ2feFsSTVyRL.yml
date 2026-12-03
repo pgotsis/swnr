@@ -1,0 +1,100 @@
+name: Overgrown Tomb
+folder: CaiKDruIclfkrr97
+sort: 6400000
+pages:
+  - name: Overgrown Tomb
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Overgrown Tomb</h1><div>
+
+        <p>A once-honored tomb lies here, forgotten or lost to the depredations of enemies. The
+        structure is likely elaborate enough to be a building in its own right, or an excavation
+        beneath some surface monument. The tomb may house a single glorious hero or be the resting
+        place of an associated group, such as a particular noble lineage, the slain of a great
+        battle, a lost city’s municipal ossuary, or some like grave.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Long-trapped undead king, Monstrous beast fat on old corpses, Necromancer jealous of his
+        prizes</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Ancestral guardian of the tomb, Curious archaeologist, Last heir of the one
+        entombed</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>It was originally a different structure turned into a mass grave due to emergency need,
+        It’s actually just a mass casualty incident in a structure, Someone’s mining the dead for
+        their remains</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Precious funerary offerings, Regalia buried with a dead ruler, Text containing secrets
+        lost to the present day</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Crumbling monument to the dead, Fallen-in gravesite, Forest of gravestones</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ZaMCBFuEEXCQaUW8
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!OT9RJ2feFsSTVyRL.ZaMCBFuEEXCQaUW8'
+_id: OT9RJ2feFsSTVyRL
+_key: '!journal!OT9RJ2feFsSTVyRL'

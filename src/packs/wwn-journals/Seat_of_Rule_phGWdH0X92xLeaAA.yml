@@ -1,0 +1,101 @@
+name: Seat of Rule
+folder: 7aHzyuep4fTm6Rni
+sort: 8000000
+pages:
+  - name: Seat of Rule
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Seat of Rule</h1><div>
+
+        <p>Some important ruler or leading figure resides in the community. This may be the seat of
+        a regional lord, or it could be the traditional residence of a high priest, great magus,
+        merchant house, or other wielder of influence. The community itself may or may not be under
+        their direct control, but the wishes of the august figure must be acknowledged by the
+        locals.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Corrupted and venal ruling figure, Conspiring usurper of the role, Vicious rebel against
+        the ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Worried advisor to the ruler, Petitioner seeking help, Rebel against an unjust
+        ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The ruler is a figurehead controlled by someone else, The community is struggling to
+        keep the seat, The ruler is not legally recognized but everyone knows the reality of their
+        influence</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Riches brought to petition the ruler, Ancestral ruling regalia, Treasure hidden by a
+        ruler of old</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Grand and ancient audience hall, Elaborate edifice now no longer used, Public building
+        related to the ruler’s role</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: IeIFzJCFehrwY4t1
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!phGWdH0X92xLeaAA.IeIFzJCFehrwY4t1'
+_id: phGWdH0X92xLeaAA
+_key: '!journal!phGWdH0X92xLeaAA'

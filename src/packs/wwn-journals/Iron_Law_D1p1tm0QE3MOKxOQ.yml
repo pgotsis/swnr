@@ -1,0 +1,99 @@
+name: Iron Law
+folder: ULiE1cn3LfEFzo6n
+sort: 5200000
+pages:
+  - name: Iron Law
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Iron Law</h1><div>
+
+        <p>There are troublesome or problematic laws to the court that its members simply cannot
+        break. They may be enforced by magical curses, by an inborn predilection of the court’s
+        members, or by a tradition that would unite all rivals against the offender. These laws are
+        likely preventing them from resolving a problem that is currently growing worse.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Suicidally rigid ruler, Troublemaker who exploits the law, Traitor who is somehow immune
+        to the law’s force</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Innovator trying to work around the law or repeal it, Troubled defender of the law who
+        sees the problem, Affiliate who can’t be helped because of the law</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The law is there for a good reason and breaking it would be worse than the problem, The
+        law can be changed if a certain great deed is done, The law’s enforcer is corrupt or mutable
+        in judgment</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key object that gives the law its force, Token that allows the bearer to ignore or lift
+        the law, Precious treasure that is unreachable as long as the law remains in force</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Chamber of judgment, Punishment place for offenders, Site of the growing problem</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 3PNkDHXL4A18h3n6
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!D1p1tm0QE3MOKxOQ.3PNkDHXL4A18h3n6'
+_id: D1p1tm0QE3MOKxOQ
+_key: '!journal!D1p1tm0QE3MOKxOQ'

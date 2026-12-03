@@ -1,0 +1,102 @@
+name: Remote Monastery
+folder: CaiKDruIclfkrr97
+sort: 7800000
+pages:
+  - name: Remote Monastery
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Remote Monastery</h1><div>
+
+        <p>There is a largely self-sustaining monastery, temple, hermitage, or other religious site
+        in the area, one inhabited by clergy who have some particular need for isolation. They may
+        be guardians of a holy site, imprisoned heretics, wardens of some refuge for travelers, or a
+        particularly rigorous or heretical sect. They may be willing to provide services for
+        strangers of acceptable character, and might well have problems that their limited resources
+        can’t solve.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Sinister-minded abbot, Demonic entity warring on the clerics, Cleric of a rival faith or
+        sect determined to destroy them and all their allies</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Friendly if unworldly local cleric, Native who trades with the monastery, Cleric who
+        seriously reconsiders their choice to come here</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The monastery has been taken over by zealots or an outside power, The monastery is a
+        cover for sinister occult doings, The place isn’t nearly as self-sufficient as it thought it
+        would be</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Sacred relic of the place, Offering made by a grateful believer, Sacred text specific to
+        their sect</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Well-guarded fields outside the walls, Heavilyfortified monastic building, Hostel for
+        travelers kept outside the monastery itself</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NPe4p1KIO0gcWQ5H
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!f3SguvdO1Bf4XNq4.NPe4p1KIO0gcWQ5H'
+_id: f3SguvdO1Bf4XNq4
+_key: '!journal!f3SguvdO1Bf4XNq4'

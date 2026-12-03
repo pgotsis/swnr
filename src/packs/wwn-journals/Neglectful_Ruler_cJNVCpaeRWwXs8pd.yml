@@ -1,0 +1,100 @@
+name: Neglectful Ruler
+folder: 7aHzyuep4fTm6Rni
+sort: 6200000
+pages:
+  - name: Neglectful Ruler
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Neglectful Ruler</h1><div>
+
+        <p>The community can’t rely on its ostensible suzerain. Whatever lord claims ownership of
+        the place is indifferent to its troubles and pays no attention to its civic disorder. The
+        lord may be incapable of giving help, or convinced their representative can handle it alone,
+        or actively seeking to punish the community for some rebellion or failure of service.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>A viceroy sending back false reports, Local grandee seizing control by violence, Cruel
+        local lord who keeps the ruler pacified with tax money</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Inspector from the suzerain, Local judge seeking justice, Harried representative in need
+        of help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The ruler has too many problems to care about this place, The ruler would actually make
+        things worse if they paid heed, The ruler’s authority is being hindered by some rival
+        power</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Tax money not yet sent, A “gift” meant to draw the lord’s help, Proof of a plot to seize
+        control of the community</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Deserted courtroom, Street crawling with local vigilante groups, Burnt-out home of a
+        political loser</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: AjDOef0y4joq6Bvc
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!cJNVCpaeRWwXs8pd.AjDOef0y4joq6Bvc'
+_id: cJNVCpaeRWwXs8pd
+_key: '!journal!cJNVCpaeRWwXs8pd'

@@ -1,0 +1,102 @@
+name: Rigid Castes
+folder: 7aHzyuep4fTm6Rni
+sort: 7600000
+pages:
+  - name: Rigid Castes
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Rigid Castes</h1><div>
+
+        <p>The locals are divided into several castes. They may be organized by social role, by
+        imputed nobility of birth, by ethnic origins, or any other dividing principle, but they
+        cannot imagine any other way of organizing themselves. A hierarchy of castes is not
+        inevitable, but there will be social and legal limits applied to ensure that each caste
+        remains fixed in its function. The outside world may or may not respect these distinctions
+        when dealing with the locals.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Conqueror seeking to impose “civilized” castes on outsiders, Impostor who’ll commit any
+        crime to conceal their true caste, Abusive upper-caste grandee</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Unfairly mistreated caste member, Determined reformer with a “better” caste plan,
+        Outsider trying to undo the caste system</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The castes are marked by ancient physiological alterations, Even the low caste locals
+        are convinced the tradition is right, Exceptional money or talent can change a person’s
+        caste</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of a group’s real caste, Goods created by a caste’s unpaid labors, Sacred regalia
+        only a certain caste can touch</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Caste-divided residential quarters, Temple dedicated to a caste, Workshop of a
+        caste</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: y7DfdY66ASsuoTow
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Y6MCquqRFtDgGdZa.y7DfdY66ASsuoTow'
+_id: Y6MCquqRFtDgGdZa
+_key: '!journal!Y6MCquqRFtDgGdZa'

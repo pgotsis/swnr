@@ -1,0 +1,98 @@
+name: Chokepoint
+folder: CaiKDruIclfkrr97
+sort: 1800000
+pages:
+  - name: Chokepoint
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Chokepoint</h1><div>
+
+        <p>There’s a natural choke point in this area: a mountain pass, a land bridge, a dry ridge
+        in a swamp, a narrow strand of untainted arratu land, a gap in a megastructure, or some
+        other slender passage. Such a chokepoint is likely part of a feature that extends outside
+        the hex, and it may be prohibitively difficult to cross this feature anywhere else. Such
+        valuable, defensible areas are rarely left unoccupied.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bandit lord who “taxes” passersby, Monstrous creature who hunts there, Ancient guardian
+        of a long-dead polity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Trader in dire need, Explorer seeking a better way, Local currently inhabiting the
+        chokepoint</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>It can be opened or blocked by a controller, It’s only recently become abnormally
+        dangerous, It’s known of only by those who want it kept secret</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Map of the passage, Token allowing safe passage, Key to controlling the passage</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Perfect ambush site, Natural fortress, High observation point commanding the pass</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 2rqwPItu3oi4CNIc
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!jroNg1iVKrhOAIil.2rqwPItu3oi4CNIc'
+_id: jroNg1iVKrhOAIil
+_key: '!journal!jroNg1iVKrhOAIil'

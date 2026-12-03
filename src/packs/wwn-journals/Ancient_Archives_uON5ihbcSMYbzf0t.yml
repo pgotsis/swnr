@@ -1,0 +1,100 @@
+name: Ancient Archives
+folder: fZLwKYVkEerTLbJK
+sort: 200000
+pages:
+  - name: Ancient Archives
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Ancient Archives</h1><div>
+
+        <p>The site once housed archives or information that would be very interesting to certain
+        modern powers. The utility or value of this information should be obvious to the players,
+        even if they’re initially unaware of its existence. Known archival sites might have sealed
+        their lore behind some fearsome guardian or a “puzzle” consisting of access procedures that
+        were self-evident in the age it was constructed in.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Maddened archive keeper, Powerful figure who wants the information kept hidden,
+        Secret-seeker who brooks no rivals</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Helpful ancient archive attendant, Hired investigator, Seeker of some related lore</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The information is conveyed in idioms or forms that are no longer clear, The information
+        is very dangerous to know, The information is buried in seas of irrelevant data that need
+        navigating</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Index to the desired information, Key to decoding the data, Cultural work that
+        elucidates the idioms or medium being used</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Library full of not-book data storage items, Scriptorium or other scribal zone, Chamber
+        related to the topic or field of the data involved</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: jC11EaVs3gZgT81e
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!uON5ihbcSMYbzf0t.jC11EaVs3gZgT81e'
+_id: uON5ihbcSMYbzf0t
+_key: '!journal!uON5ihbcSMYbzf0t'
