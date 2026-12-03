@@ -1,0 +1,100 @@
+name: Infectious Miasma
+folder: fZLwKYVkEerTLbJK
+sort: 5000000
+pages:
+  - name: Infectious Miasma
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Infectious Miasma</h1><div>
+
+        <p>A contagious disease has infected the natives and might plague any intruders as well. The
+        sickness isn’t fatal, but it may induce physical or mental changes that make life in the
+        outside world difficult; the ruin itself might be an environment optimized for the
+        afflicted. Conversely, the ruin might be a leprosarium or place of exile for those who catch
+        some virulent plague or socially-despised illness.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Tyrant physician-chief who controls treatment, Ruler maddened by the illness, Plague
+        priest determined to spread the disease</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Innocent native suffering from the sickness, Outsider medical missionary, Hapless
+        chieftain trying to hold things together</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The ruin has been sealed off by the outside world, The plague turns the natives into
+        living tools or slave-entities, Cures only temporarily suppress the disease’s symptoms</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Research needed for a lasting cure, Treasures left by a dead sufferer, Vital resources
+        needed for the sick to survive</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Gathering-place full of the walking ill, Shrine to a healing god, Pits where
+        disease-warped victims are exiled</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: hrM06yNsOI9nOpGs
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!GPNkc2PVKj2hnXmN.hrM06yNsOI9nOpGs'
+_id: GPNkc2PVKj2hnXmN
+_key: '!journal!GPNkc2PVKj2hnXmN'

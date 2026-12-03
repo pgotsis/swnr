@@ -1,0 +1,100 @@
+name: Abandoned Village
+folder: CaiKDruIclfkrr97
+sort: 200000
+pages:
+  - name: Abandoned Village
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Abandoned Village</h1><div>
+
+        <p>Wilderness villages tend to be unstable “gold rush” settlements in the best of times,
+        attracting those who lack any sound place elsewhere. This village failed as rapidly as it
+        was formed. It may have been overrun by marauders, depopulated by disease, hollowed out by a
+        failed harvest, torn apart by civil strife, or just abandoned for better prospects
+        elsewhere.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bandit chief or sorcerer responsible for the ruin, Crazed village head turned hermit,
+        Monstrous entity nesting in the remains</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Last stubborn holdout, Lord’s bailiff looking for answers, Hapless pioneer who’s arrived
+        to an empty ruin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>It’s now populated by something inhuman, It was built on top of a place abandoned for
+        good reason, The wilderness is reclaiming it in a dangerous way</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Heirloom left behind in the flight, Buried treasure of the villagers, The relic that
+        caused the ruin</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Overgrown village meeting hall, Home with everything left just as it was at that moment,
+        Burnt-out shrine to the local god</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: f9Wig38wPIMOGojW
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!MiFRsGVxZA3OXyBw.f9Wig38wPIMOGojW'
+_id: MiFRsGVxZA3OXyBw
+_key: '!journal!MiFRsGVxZA3OXyBw'

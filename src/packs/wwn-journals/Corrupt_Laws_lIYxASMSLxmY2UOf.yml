@@ -1,0 +1,99 @@
+name: Corrupt Laws
+folder: 7aHzyuep4fTm6Rni
+sort: 1200000
+pages:
+  - name: Corrupt Laws
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Corrupt Laws</h1><div>
+
+        <p>What law exists here is for sale, or does not apply to certain favored groups or castes.
+        While some degree of corruption and noble license exists almost everywhere, this community
+        lacks any shred of impartiality. Strangers might be fleeced by local lawmen, evildoers can
+        be absolved by a payment, and powerful gentry do as they please.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Immensely venal magistrate, Local lord who fails to see any problem with the "natural"
+        order, Crime boss taking blatant advantage of the corruption</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>A crusading law enforcer, Royal investigating censor, Victim of a cruel injustice</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The favored class are vital to the community's security, The natives would rather pay
+        predictable bribes than risk facing real justice, The real law is enforced by a secret group
+        of natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>An uncollected pile of bribe money, Stolen goods yet unsold, Blackmail evidence on the
+        chief magistrate</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>A courtroom where the law is sold, Crime scene with an unconcerned criminal, Site of
+        brutal vigilante justice</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: hyOc6NF9l9z4KjRs
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!lIYxASMSLxmY2UOf.hyOc6NF9l9z4KjRs'
+_id: lIYxASMSLxmY2UOf
+_key: '!journal!lIYxASMSLxmY2UOf'

@@ -1,0 +1,99 @@
+name: Gate Keeper
+folder: ULiE1cn3LfEFzo6n
+sort: 4000000
+pages:
+  - name: Gate Keeper
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Gate Keeper</h1><div>
+
+        <p>The court controls access to some critical resource or social function. It might have an
+        effective lock on the local law, or control the irrigation network for regional farms, or
+        provide vital religious services to faithful believers. If it abuses this power too greatly,
+        however, its rivals will combine against it and may seize control of the resource.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Reckless leader who’s overplaying their hand, Outside schemer planning to break their
+        monopoly, Corrupt court member who’s undermining the control for their own benefit</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Earnest outsider with a monopoly-breaking idea, Frustrated court member trying to reform
+        the monpoly’s administration, Hard-pressed local mistreated by the monopoly</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The next alternative monopolist is much worse, A monopoly-breaker has vile intentions,
+        The monopoly rests with them for secret but very good reasons</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Some good produced by the monopoly, License or leave to violate the monopoly, Device
+        that greatly weakens the monopoly</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Site where the monopoly is practiced, Secret wildcatter site of unlicensed production,
+        Private production site of one of the court’s elites</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: H2yYwueYtQhAbbPS
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ORFAoS0yG62NMn9h.H2yYwueYtQhAbbPS'
+_id: ORFAoS0yG62NMn9h
+_key: '!journal!ORFAoS0yG62NMn9h'

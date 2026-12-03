@@ -1,0 +1,101 @@
+name: Poisonous Cliques
+folder: ULiE1cn3LfEFzo6n
+sort: 6800000
+pages:
+  - name: Poisonous Cliques
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Poisonous Cliques</h1><div>
+
+        <p>The court is riven by at least two viciously hostile cliques, both of which are
+        determined to ruin or kill the other. Nonaligned members of the court are forced to submit
+        to one or the other lest they be enemies to both and all normal business of the court is
+        paralyzed by their incessant quarreling. This hostility may be open and overt, or it may be
+        veiled behind venomous courtesies and cruelly heartless protocols.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Outside rival who provoked the clique formation, Traitor seeking mutual destruction,
+        Brutal clique leader who will do anything for victory</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Unaligned member trying to stay alive, Outside ally distressed by the infighting, Weak
+        leader unable to rein in the hostilities</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>One clique is sympathetic but just as determined to attain total victory as the other,
+        The cliques are destroying the very prize they fight over, A secret internal faction waits
+        to pick up the pieces</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Treasure the cliques are fighting over, Tool or artifact meant to break the stalemate,
+        Documents showing a traitor within one clique’s leadership</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Well-separated court residences for the cliques, Holding ruined by their infighting,
+        Destroyed former residence of a loser of the fighting</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: DNpoBc4pjf32YspF
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!x06qsSJ0boziifPh.DNpoBc4pjf32YspF'
+_id: x06qsSJ0boziifPh
+_key: '!journal!x06qsSJ0boziifPh'

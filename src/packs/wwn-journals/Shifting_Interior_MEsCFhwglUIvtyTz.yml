@@ -1,0 +1,100 @@
+name: Shifting Interior
+folder: fZLwKYVkEerTLbJK
+sort: 8800000
+pages:
+  - name: Shifting Interior
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Shifting Interior</h1><div>
+
+        <p>The interior of the ruin is not stable, and shifts and alters over time or through some
+        enigmatic cycle. It may be composed of constantly-moving elements of some ancient
+        megastructure, or be spatially distorted by a decaying Working, or infested with inhabitants
+        that are constantly rebuilding or reworking the layout. The natives may have some key
+        knowledge that lets them navigate the changes.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Transdimensional intruder entity, Berserk master of the rebuilders, Sinister exile using
+        the place as a refuge</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Friendly native guide, Relative of one lost in the labyrinth, Frustrated builder in need
+        of help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The shifts encode an important secret, If the shifts are interrupted a catastrophe will
+        ensue, The shifts are under the control of the ruin’s master</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to control the shifts, Map of the alterations, The treasure within the labyrinth’s
+        heart</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Room that’s changed from the last time they saw it, Churning death zone of moving
+        perils, Maze of twisty little passages all alike</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ZMf5JOpRW1JMU0gL
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!MEsCFhwglUIvtyTz.ZMf5JOpRW1JMU0gL'
+_id: MEsCFhwglUIvtyTz
+_key: '!journal!MEsCFhwglUIvtyTz'

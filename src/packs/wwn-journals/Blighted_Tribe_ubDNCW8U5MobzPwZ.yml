@@ -1,0 +1,101 @@
+name: Blighted Tribe
+folder: CaiKDruIclfkrr97
+sort: 1400000
+pages:
+  - name: Blighted Tribe
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Blighted Tribe</h1><div>
+
+        <p>A tribe of Blighted live in the hex. They may be violent war-creatures naturally hostile
+        to normal humanity or beings cursed with some trait or nature that makes it impossible for
+        them to live in civilization. Relations are unlikely to be warm in either case, but the
+        latter might be persuaded to parley if the party can work around their limitations and win
+        their trust.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Brutal Blighted war-chief, Outsider using them as living tools, Human hunter bent on
+        slaughtering inoffensive Blighted</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Native not so Blighted as their brethren, Human trader who deals with them, Local human
+        who knows their ways</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Their blight was once very useful to the ancient polity that existed here, They’re only
+        Blighted because they lack something to temper it that this site once provided, They’re
+        dying out and desperate to win allies against their many predators</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Valuable Blighted-made product, Relics of those who twisted them, Trophies taken from
+        their prey</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Human structure reworked to fit their nature, Site of a gruesome massacre, Shrine or
+        monument honoring their creators</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: M7MhlA1MGPbzdugc
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ubDNCW8U5MobzPwZ.M7MhlA1MGPbzdugc'
+_id: ubDNCW8U5MobzPwZ
+_key: '!journal!ubDNCW8U5MobzPwZ'

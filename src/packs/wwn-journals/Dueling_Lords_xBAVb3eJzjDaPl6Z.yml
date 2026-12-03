@@ -1,0 +1,99 @@
+name: Dueling Lords
+folder: 7aHzyuep4fTm6Rni
+sort: 2600000
+pages:
+  - name: Dueling Lords
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Dueling Lords</h1><div>
+
+        <p>Two different major powers are fighting over control of the community. Two rival lords, a
+        baron and a merchant-price, the mayor and a local high priest, or some other combination
+        struggle to achieve dominance. They may both have justifiable claim on running the
+        community, or one may be a greedy interloper.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Third party profiting by the strife, Traitor to one of the rivals, Outsider vulture
+        wanting both rivals to fail</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Harried local peacemaker, Impotent judge appointed by a disinterested higher authority.
+        Appealing partisan of one rival</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The rival with the most legitimate claim is the least suitable to rule, A vital civic
+        task is left undone until a ruler is determined, Both rivals have terrible plans</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Token of legitimate rule, Bribe meant for a powerful local, Proof of a rival's
+        malfeasance</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Deadlocked city hall, Site of mob violence between rival groups, Tavern full of
+        well-armed partisans</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: GHRITckcabs7YLJ3
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!xBAVb3eJzjDaPl6Z.GHRITckcabs7YLJ3'
+_id: xBAVb3eJzjDaPl6Z
+_key: '!journal!xBAVb3eJzjDaPl6Z'

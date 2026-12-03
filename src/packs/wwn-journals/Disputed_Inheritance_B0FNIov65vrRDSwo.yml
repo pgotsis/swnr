@@ -1,0 +1,101 @@
+name: Disputed Inheritance
+folder: ULiE1cn3LfEFzo6n
+sort: 2800000
+pages:
+  - name: Disputed Inheritance
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Disputed Inheritance</h1><div>
+
+        <p>The court’s rule or property is due to pass on to the next generation, but there are
+        multiple claimants to it. Each has some colorable legitimacy, and factions and secret
+        supporters are doubtless rife in the court. They’re well-balanced enough that brute force
+        seems a risky route to take, though matters are rapidly coming to a head as the need to
+        establish a new leader is intense.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cruel and vicious heir, Incompetent heir who has the best claim, Outside enemy backing
+        the strife</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Most talented heir but with the worst position, Hapless heir in dire need of protection,
+        Loyal retainer trying to avert disaster</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Legitimacy rests on possession of a now-lost relic, If the struggle lasts much longer
+        the patrimony will be ruined or lost, A selfish regent is exploiting the court during the
+        interregnum</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Bribe intended for the faction leaders, Precious relic of legitimacy, The real and
+        verified will</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Tense and angry court meeting hall, Heir’s country estate, Court plaza where the
+        factions don’t mingle</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 2GrtjbpxrVwSfnsY
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!B0FNIov65vrRDSwo.2GrtjbpxrVwSfnsY'
+_id: B0FNIov65vrRDSwo
+_key: '!journal!B0FNIov65vrRDSwo'

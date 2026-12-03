@@ -1,0 +1,102 @@
+name: Raider Lair
+folder: fZLwKYVkEerTLbJK
+sort: 7200000
+pages:
+  - name: Raider Lair
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Raider Lair</h1><div>
+
+        <p>Some ruins are dangerous only to intruders, but this one actively sends out raiding
+        parties to plunder the surroundings. Many such lairs prefer to go relatively far afield to
+        obscure their origins and avoid the hostility of their immediate neighbors. Others have
+        specific grudges to nurse, or particular targets that have incurred their wrath. Hostages
+        might be taken back for ransom, labor, or food, depending on the nature of the
+        inhabitants.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ambitious bandit chieftain, Embittered exiled lord, Monstrous ruler who hungers for
+        outside wealth</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Relative of a kidnapped victim, Escapee from the raiders, Local reeve trying to cope
+        with the raids</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The raiders are being backed by an outside power hostile to its neighbors, The raiders
+        exact a brutal tribute for their “protection”, The raiders had or have a sympathetic
+        cause</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Priceless relic taken by the raiders, Cache of supplies they need badly, Loot hidden by
+        the plunderers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Raucous and vile raider camp, Re-purposed room turned into the chief’s lair, Treasure
+        chamber full of looted goods</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 8ZDNvCuV8vCgFDWe
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!55yexSE1tE9SOBJ2.8ZDNvCuV8vCgFDWe'
+_id: 55yexSE1tE9SOBJ2
+_key: '!journal!55yexSE1tE9SOBJ2'

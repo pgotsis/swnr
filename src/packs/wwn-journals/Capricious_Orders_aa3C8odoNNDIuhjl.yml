@@ -1,0 +1,101 @@
+name: Capricious Orders
+folder: ULiE1cn3LfEFzo6n
+sort: 1400000
+pages:
+  - name: Capricious Orders
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Capricious Orders</h1><div>
+
+        <p>The court is issuing unreasonable orders to those under its authority, demanding
+        excessive tribute, unreasonable obediences, or similar sacrifices. The court leader may be
+        new and over-confident of their power, or the court may be in dire trouble and needs more
+        resources, or rival forces may be goading or manipulating the court into overplaying its
+        hand out of recklessness or ignorance of the true state of affairs.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Arrogant new lord, Mentally unstable or bewitched ruler, Scheming advisor in a rival
+        power’s pay</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Mistreated subject of the court, Frustrated moderate member, Reasonable rival of the
+        current ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The demands are all to fulfill a great secret plan, The demands are punishment for a
+        failed rebellion, The court doesn’t want to make the demands but is somehow forced to do
+        so</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Heavy load of tribute, Stolen treasure that the court demanded be produced,
+        Privately-diverted wealth from the demands</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Angry court reception hall, Public plaza with darkly-grumbling locals, Enterprise closed
+        down due to a failure to deliver on the demands</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: NrcmOjSBtgKHAafD
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!aa3C8odoNNDIuhjl.NrcmOjSBtgKHAafD'
+_id: aa3C8odoNNDIuhjl
+_key: '!journal!aa3C8odoNNDIuhjl'

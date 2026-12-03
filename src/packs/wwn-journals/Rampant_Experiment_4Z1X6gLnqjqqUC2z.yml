@@ -1,0 +1,101 @@
+name: Rampant Experiment
+folder: CaiKDruIclfkrr97
+sort: 7200000
+pages:
+  - name: Rampant Experiment
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Rampant Experiment</h1><div>
+
+        <p>Not every Working or spell research is a success, and some effort here went drastically
+        wrong. Some sort of rampantly overgrown flora or monstrously altered fauna roam the place,
+        the result of magic gone awry. They probably have some quality or trait that was useful to
+        the creator, but it was combined with so many drawbacks or dangers that the result is a
+        menace.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Mad sorcerer who caused it, Creature warped terribly by the experiment, Looter with no
+        regard for the chaos their blundering is releasing</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Apologetic apprentice of the culprit, Non-hostile experimental victim, Local desperately
+        fighting the experiments</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>An outside power is promoting the disaster because it’s somehow to their advantage, The
+        experiment results seem wholly beneficial at first, The experiment’s area of effect is
+        slowly growing</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Cure or tool to halt the experiment, Precious object created by the experiment, Magical
+        tool used in the experiment</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Sinister occult laboratory, Normal area terribly warped by the experiment, Local
+        structure destroyed by the experiment</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: bil4NOAfFCR8q34j
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!4Z1X6gLnqjqqUC2z.bil4NOAfFCR8q34j'
+_id: 4Z1X6gLnqjqqUC2z
+_key: '!journal!4Z1X6gLnqjqqUC2z'

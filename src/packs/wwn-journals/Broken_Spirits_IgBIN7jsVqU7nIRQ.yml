@@ -1,0 +1,99 @@
+name: Broken Spirits
+folder: 7aHzyuep4fTm6Rni
+sort: 1000000
+pages:
+  - name: Broken Spirits
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Broken Spirits</h1><div>
+
+        <p>The locals are in a state of despair and dull apathy. They've lost the things that used
+        to give them pride and hope, with the best among them carrying on out of habitual duty and
+        the worst giving ready hands to shameful deeds and ignoble acts. No one really believes the
+        future can be better, and most seek only to satisfy immediate appetites.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cruel tyrant who broke them, Slaver trading on the hopeless, Merchant of despair and its
+        costly escapes</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Determined young local leader, Proud old rememberer of better days, Furious rebel
+        against the world</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>An outside power wants to keep them safely broken, Their fall was due to their own sins
+        and errors, They could be very dangerous if they regain their spirit</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Symbolic item of former glory, Resources to kickstart a new source of pride, Treasure
+        laid up in splendid times</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Crumbling monument to a past victory, "Wealthy" town area that's shabby and ill-kept,
+        Empty temple to a once-loved god</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: Ss8066k2HZuviIBb
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!IgBIN7jsVqU7nIRQ.Ss8066k2HZuviIBb'
+_id: IgBIN7jsVqU7nIRQ
+_key: '!journal!IgBIN7jsVqU7nIRQ'

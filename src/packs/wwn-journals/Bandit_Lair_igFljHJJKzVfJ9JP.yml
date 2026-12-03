@@ -1,0 +1,102 @@
+name: Bandit Lair
+folder: CaiKDruIclfkrr97
+sort: 1000000
+pages:
+  - name: Bandit Lair
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Bandit Lair</h1><div>
+
+        <p>Bandits lair in this hex, which is presumably close enough to civilized lands to serve as
+        a base for their operations. Not every bandit lair is a hidden cave; some operate out of
+        subverted or cowed villages, others hide among remote monasteries, and some just camp in
+        convenient glades long enough to rest, refit, and trade with black marketeers. It might be a
+        seasonal lair as well, with local peasants turning bandit at certain profitable times of the
+        year.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ruthlessly pragmatic bandit chief, Wealthy grandee wielding the bandits against rivals,
+        Heartless slaver gathering stock</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hapless missionary of a kinder way, Local taken as a slave, Runaway bandit who
+        repents</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>They have a traditional prey and don’t usually rob others, They’re the degenerate
+        remnants of a once-noble cause, They’re a confederacy of thieving groups that often
+        quarrel</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Loot taken from a recent success, Priceless heirloom owned by a noble-turned-bandit,
+        Precious relic the bandits don’t realize is so valuable</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Raucous glade full of drink and debauchery, Repurposed estate, Makeshift palisaded
+        camp</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: TRK1iRlAIPnlGb6M
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!igFljHJJKzVfJ9JP.TRK1iRlAIPnlGb6M'
+_id: igFljHJJKzVfJ9JP
+_key: '!journal!igFljHJJKzVfJ9JP'

@@ -1,0 +1,101 @@
+name: Decadent Locals
+folder: 7aHzyuep4fTm6Rni
+sort: 2000000
+pages:
+  - name: Decadent Locals
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Decadent Locals</h1><div>
+
+        <p>The locals enjoy repulsive vices and shameful appetites. They may have religious sanction
+        for their evils, or neighbors might trade with them for such things, or they could be
+        followers of some ideology that blesses such pursuits. Their economy or their social
+        organization is usually heavily reliant on such traffic, and to ensure its continuance they
+        may have made bargains with things worse than humans.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Trader in hideous sins, Bored gentry in search of a cruel thrill, Once-prey that has
+        become an even worse predator</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Local who has secret doubts about the vice, Crusader from outside, Escaped victim
+        seeking vengeance</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The victims of the vice are a class or type that their neighbors don't care about in the
+        slightest, They have ways to make their vices give them power, Their society is attractive
+        aside from this hideous urge</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>A stolen victim of great value to someone else, Proof of an outside noble's trade with
+        them, Precious regalia used in the vice</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Salon of hideous beauty, Stinking slave pit, Mundane locale of ordinary business tainted
+        by their evil</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: mcmEQDG9ATVYz7Jr
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!pxB3JAmsf5dPJUfo.mcmEQDG9ATVYz7Jr'
+_id: pxB3JAmsf5dPJUfo
+_key: '!journal!pxB3JAmsf5dPJUfo'

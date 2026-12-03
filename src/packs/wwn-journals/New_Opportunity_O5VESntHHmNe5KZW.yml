@@ -1,0 +1,102 @@
+name: New Opportunity
+folder: ULiE1cn3LfEFzo6n
+sort: 6200000
+pages:
+  - name: New Opportunity
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>New Opportunity</h1><div>
+
+        <p>Some special new opportunity has been presented to the court, one that offers a great
+        deal of personal wealth or glory. Only some of the court can take advantage of it, however,
+        and it can be easily spoiled by dissent from within; they argue now over who is to be
+        allowed to exploit the opportunity. New unexplored lands, royal monopoly patents, the hand
+        of a very eligible spouse, or some other limited windfall awaits the winner.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Bitter enemy who had the opportunity taken from them and given to the court, Jealous
+        internal spoiler who plots to ruin it, Leader who greedily seeks to keep all of it to
+        themselves</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Talented but ill-supported candidate, Outsider who wants the opportunity handled fairly,
+        Disenfranchised true discoverer of the opportunity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>It’s a trap and will ruin those who embrace it, The ease of any one spoiler ruining it
+        has paralyzed deliberations, The opportunity has its own ideas about who should exploit
+        it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to unlocking the opportunity, Rich treasure safeguarded by the opportunity, Token
+        that will allow the holder to exploit the opportunity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Site where the new chance is brightest, Camp or building for preparations, Site of a
+        failed effort</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: fzxykKS7Y8zTN5VN
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!O5VESntHHmNe5KZW.fzxykKS7Y8zTN5VN'
+_id: O5VESntHHmNe5KZW
+_key: '!journal!O5VESntHHmNe5KZW'

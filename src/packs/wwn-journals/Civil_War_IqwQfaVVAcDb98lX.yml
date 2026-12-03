@@ -1,0 +1,100 @@
+name: Civil War
+folder: fZLwKYVkEerTLbJK
+sort: 1200000
+pages:
+  - name: Civil War
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Civil War</h1><div>
+
+        <p>There are at least two organized factions within the ruin that are at war with each
+        other. They all have motives that make simply leaving the place an unappealing prospect, and
+        some of them might be eager to enlist outside help in ousting their rivals. Given the low
+        population of most ruins, the war is likely a restricted one of raids, ambushes, and murders
+        of convenience, and the traps and snares they set might catch more than their foes.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Faction leader with dreams of conquest, Crazed warlord, Treacherous plotter who betrays
+        their hired help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Faction leader with benevolent aims, Innocent local caught in the crossfire, Would-be
+        peacemaker</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>They both want the same thing but in different ways, Both sides will unite swiftly
+        against invaders, Neither side wants anything that outsiders are going to like much</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>The macguffin they’re fighting over, Weapon to destroy their rivals, Wealth to bribe
+        other helpers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Site of a vicious ambush, Defaced monument or symbol of a rival faction, Dangerous
+        no-man’s land zone within the ruin</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: wDitX9IoaIhih8lS
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!IqwQfaVVAcDb98lX.wDitX9IoaIhih8lS'
+_id: IqwQfaVVAcDb98lX
+_key: '!journal!IqwQfaVVAcDb98lX'

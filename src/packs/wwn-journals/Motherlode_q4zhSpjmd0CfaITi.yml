@@ -1,0 +1,100 @@
+name: Motherlode
+folder: CaiKDruIclfkrr97
+sort: 5800000
+pages:
+  - name: Motherlode
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Motherlode</h1><div>
+
+        <p>Some precious ore, rare wood, magical elixir, arcanely-potent extract, or other natural
+        product is in great supply here. Anyone capable of extracting it without interruption would
+        become very wealthy, though the natives, the local fauna, or rival competitors may make that
+        ambition difficult to fulfill. The motherlode might be known only to the natives, or is
+        perhaps known to no one at all due to its concealment or exotic nature.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Prospector devoid of moral qualms, Existing site owner who’s lethally paranoid, Local
+        lord who intends to utterly exploit the eventual site owner</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Humble laborer in the mines, Poor but talented prospector, Land-wise local who knows of
+        it</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The substance is very hazardous to the extractor, Extracting it would break a very
+        powerful local monopoly, It was buried or sealed away for a very good reason</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Sample proving the motherlode’s worth, Ancient tools that make extraction practical,
+        Capital needed to begin extraction</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>The dangerous extraction site itself, Cave where prior extractors stored their
+        equipment, Makeshift barracks where the laborers sleep</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: K41DrsqxlEbZCTkl
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!q4zhSpjmd0CfaITi.K41DrsqxlEbZCTkl'
+_id: q4zhSpjmd0CfaITi
+_key: '!journal!q4zhSpjmd0CfaITi'

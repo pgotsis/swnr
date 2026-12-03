@@ -1,0 +1,100 @@
+name: Hidden Within
+folder: fZLwKYVkEerTLbJK
+sort: 4200000
+pages:
+  - name: Hidden Within
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Hidden Within</h1><div>
+
+        <p>The ruin is actually underneath a seemingly-ordinary structure or inhabited human
+        settlement. Secret passages or long-forgotten portals lead down into it, and only a short
+        space away from ordinary human life a ruin can seethe with sinister secrets. The ruin may
+        have been built over accidentally, intentionally buried, or perhaps excavated by the current
+        structure’s original builders.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Thing that creeps up from below at night, Longburied evil, Reckless adventurer stirring
+        up things beneath</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Passage-wise urchin, Architect with too much curiosity, Hapless local sewer worker</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The structure’s inhabitants have a secret deal with the ruin dwellers, The ruin dwellers
+        masquerade as the structure’s inhabitants, Time-delayed catastrophe will happen after the
+        ruin’s opened</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Key to open the hidden passage below, Treasure hidden in the ruin in ages past, Ancient
+        relic the ruin was made to contain</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Passage hidden behind now-crumbling construction, Mundane room above a monstrous evil,
+        Secret passages that have peepholes into the structure above</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: PiiZB587aYclsL5H
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!3eXR0wM6lLZCDfIF.PiiZB587aYclsL5H'
+_id: 3eXR0wM6lLZCDfIF
+_key: '!journal!3eXR0wM6lLZCDfIF'

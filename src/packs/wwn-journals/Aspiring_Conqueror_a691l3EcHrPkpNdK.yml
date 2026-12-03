@@ -1,0 +1,100 @@
+name: Aspiring Conqueror
+folder: fZLwKYVkEerTLbJK
+sort: 400000
+pages:
+  - name: Aspiring Conqueror
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Aspiring Conqueror</h1><div>
+
+        <p>Some power within the ruin has ambitions of conquest, and plans to use the site as a base
+        for dominating the surrounding lands. Such a warlord might be wholly reliant on the ruin’s
+        denizens, or they could be recruiting minions from outcasts or renegades and so be willing
+        to parley with adventurers. Not all the lieutenants of such leaders are always supportive of
+        the plan.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Inhuman warlord, Fanatical cult leader, Embittered outlaw-noble</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hapless local village headman, Minion who reconsidered their allegiance, Former leader
+        who was pushed aside by the new one</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Some of the locals honestly think the conqueror would be a better ruler, The conqueror
+        actually has a legitimate claim on the land, The conqueror is being backed by enemies of the
+        local ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Cache of military supplies, Plunder taken from their first victims, Important hostage in
+        their keeping</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ruin barracks whipped into order, Training field in use, Nearby village they’ve
+        crushed</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: OTHEkgScS7Sxim55
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!a691l3EcHrPkpNdK.OTHEkgScS7Sxim55'
+_id: a691l3EcHrPkpNdK
+_key: '!journal!a691l3EcHrPkpNdK'

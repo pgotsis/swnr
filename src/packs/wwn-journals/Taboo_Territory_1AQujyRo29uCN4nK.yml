@@ -1,0 +1,101 @@
+name: Taboo Territory
+folder: CaiKDruIclfkrr97
+sort: 8800000
+pages:
+  - name: Taboo Territory
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Taboo Territory</h1><div>
+
+        <p>Part of this area is strictly off-limits. It may be restricted to a particular holy
+        priesthood, local rulers, the heirs of a particular lineage, or to everyone. The taboo may
+        be the product of local religious beliefs, ruling edicts, or a practical realization that
+        intruders keep stirring up perils that the locals have to deal with. Watchers likely keep
+        guard over the area and may or may not speak up to warn off potential trespassers.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>The horrible thing within the territory, Bandit chief taking advantage of the taboo to
+        hide there, Ancient guardian of the domain</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Explorer lacking in caution, Accidental trespasser into the zone, Local who desperately
+        needs something from inside the area</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Entering the zone visibly marks trespassers for a time, A hostile force too strong for
+        the warders is trying to get in or out, The taboo is rational but the reason the locals have
+        is badly mistaken</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Treasure unplundered within the zone, The precious relic the taboo is meant to guard,
+        Valuable plant or animal that grows undisturbed within</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ancient ruin untouched by intruders, Watchpost with a view of the site, Sealed gate to
+        the zone</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: YK8a563yhCs8foIR
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!1AQujyRo29uCN4nK.YK8a563yhCs8foIR'
+_id: 1AQujyRo29uCN4nK
+_key: '!journal!1AQujyRo29uCN4nK'

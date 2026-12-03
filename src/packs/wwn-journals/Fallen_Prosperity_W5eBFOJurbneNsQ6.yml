@@ -1,0 +1,101 @@
+name: Fallen Prosperity
+folder: 7aHzyuep4fTm6Rni
+sort: 3200000
+pages:
+  - name: Fallen Prosperity
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Fallen Prosperity</h1><div>
+
+        <p>The community used to be much richer, but something happened recently to crush its source
+        of prosperity. Different factions of the community might be trying to grasp at the remaining
+        dregs of wealth, others might try to restart the failed industry, and some might look for a
+        new livelihood. Any group or entity thought responsible for the collapse is likely to be
+        treated very harshly, and some locals might find profit in shifting the blame to their
+        enemies.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Outside profiteer squeezing the newly-poor, Local monopolizing the remaining income,
+        Demagogue blaming everything on their enemy</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Plucky local trying to make a new go of things, Harried disburser of limited charity,
+        Riches-torags native trying to maintain their dignity</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Their loss is a rival’s gain, Someone’s offering them a new industry at a terrible
+        price, The leadership is refusing to accept the new reality</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Priceless relic of their former wealth, Supplies vital to a budding industry, Resources
+        once held lightly that now are very precious here</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ill-maintained but splendid public building, Mansion marked by genteel poverty, Empty
+        shop once catering to the rich</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: MjOJLYzAHa8TaRox
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!W5eBFOJurbneNsQ6.MjOJLYzAHa8TaRox'
+_id: W5eBFOJurbneNsQ6
+_key: '!journal!W5eBFOJurbneNsQ6'

@@ -1,0 +1,100 @@
+name: Enemy Within
+folder: 7aHzyuep4fTm6Rni
+sort: 2800000
+pages:
+  - name: Enemy Within
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Enemy Within</h1><div>
+
+        <p>The locals are convinced that there is some terrible threat against them working from
+        within their society. It may be a matter of dark sorcerers, foreign spies, traitorous
+        neighbors, shapeshifting monsters, or some other hidden evil. This evil may be a recent
+        fear, or it may be an inherited peril they’ve always had to guard against. The danger itself
+        may or may not exist, or if it exists it may not justify the steps being taken.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Local inquisitor targeting his personal enemies, Leader of the sinister evil, Traitorous
+        local in service to the evil</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Unjustly accused victim, Local ruler trying to restrain the mob, Skilled and discerning
+        hunter of the evil</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The evil is real but actually running the inquisition, The hunters are creating the evil
+        whether intentionally or no, The evil really is exactly as bad as the hunters say it is</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Confession naming perpetrators of the evil, Wealth taken from condemned sinners,
+        Resources gathered by the agents of the evil</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Confiscated home of an evildoer, Public execution site for the wicked, Courtroom where
+        the evil is being tried</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: BLkhifHMXmr4rdDR
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!pxE7g2C2GTinhFPm.BLkhifHMXmr4rdDR'
+_id: pxE7g2C2GTinhFPm
+_key: '!journal!pxE7g2C2GTinhFPm'

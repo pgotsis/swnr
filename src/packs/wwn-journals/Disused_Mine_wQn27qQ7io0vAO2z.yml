@@ -1,0 +1,99 @@
+name: Disused Mine
+folder: CaiKDruIclfkrr97
+sort: 3400000
+pages:
+  - name: Disused Mine
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Disused Mine</h1><div>
+
+        <p>A mine of some kind once existed here. While shaft mines with tunnels and galleries are
+        the common type for present-day delvings, ancient strip mines here may have peeled off whole
+        mountainsides or exposed some massive megastructure that was stripped for parts in a prior,
+        lost age. The forgotten mines of a prior era might have left tailing piles or trace deposits
+        that are valuable to a more depleted age.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Crazed wildcat miner, Thing from delving too deep, Undead and tireless mine boss</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Eager prospector, Native dwelling in the mines, Ancient friendly mining automaton</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>They were mining a buried civilization rather than ores, Groups are fighting over
+        control of the mine, The mine was partially re-purposed for the needs of a group of
+        natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Motherlode of precious materials, Storehouse of refined product, Map to a virgin
+        strike</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Massive pitch-black subterranean gallery, Mound made of centuries worth of tailings,
+        Stillpoisoned land in a processing waste zone</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: I8vNWNxcel6mb1px
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!wQn27qQ7io0vAO2z.I8vNWNxcel6mb1px'
+_id: wQn27qQ7io0vAO2z
+_key: '!journal!wQn27qQ7io0vAO2z'

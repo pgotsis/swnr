@@ -1,0 +1,100 @@
+name: Lost Battlefield
+folder: CaiKDruIclfkrr97
+sort: 4600000
+pages:
+  - name: Lost Battlefield
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lost Battlefield</h1><div>
+
+        <p>A terrible battle was fought here at some point in the past, perhaps before the
+        wilderness became what it is now. The locals may or may not remember the event, but the
+        battle left some pronounced effect on the area. Undead may be exceptionally common here, or
+        an ancient weapon may have curdled the land, or the automatons that fought here may still be
+        watchful for new enemies.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Looter-archaeologist and his minions, Undying warlord, Relentless ancient automaton</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Curious scholar from afar, Heir to one of the warring sides, Ancestral caretaker of the
+        field</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The battle is reenacted by locals either ritually or in earnest every so often, A
+        priceless item of ruling regalia was lost here, The battlefield’s full of unexploded ancient
+        munitions</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Potent weapon of ancient days, Precious treasure carried here by a slain noble warrior,
+        Bones of a sainted hero revered by the locals</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Hasty and makeshift tomb of a war leader, Land churned up by ancient war magic, Vast
+        burial mound amid a bleak plain</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: kuF3eMp8VVvv9sGA
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Vc7A4JDUtyJ5FTQz.kuF3eMp8VVvv9sGA'
+_id: Vc7A4JDUtyJ5FTQz
+_key: '!journal!Vc7A4JDUtyJ5FTQz'

@@ -1,0 +1,100 @@
+name: Hospitable Natives
+folder: fZLwKYVkEerTLbJK
+sort: 4600000
+pages:
+  - name: Hospitable Natives
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Hospitable Natives</h1><div>
+
+        <p>While not all denizens of the ruin are friendly, there’s at least one faction that’s
+        known to be willing to host guests and negotiate for favors. This group may be made up of
+        bandits, exiles, hermits, or other social outcasts who find even the most dubious human
+        visitors preferable to their neighbors, or they might be “civilized” humanoids who find it
+        profitable to parley as well as raid.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Sinister chieftain with ulterior motives, Xenophobic rebel who hates outsiders, Outsider
+        adventurer bent on exploiting their hospitality</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Wide-eyed native urchin, Outsider gone native, Outsider envoy trying to make a pact with
+        them</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>They’re hospitable because they desperately need allies, They recently were betrayed by
+        a guest, Their hospitality comes at a high price</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Trade goods gathered from the ruin, Map of the ruin interior, Key to unlock a route
+        normally accessible only to ruin natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Alien but friendly meeting-chamber, Makeshift guest lodgings, Ritual room for strange
+        rites</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: Yj3lg982oktRx42j
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!eNlnJDaw2VZCSYRH.Yj3lg982oktRx42j'
+_id: eNlnJDaw2VZCSYRH
+_key: '!journal!eNlnJDaw2VZCSYRH'

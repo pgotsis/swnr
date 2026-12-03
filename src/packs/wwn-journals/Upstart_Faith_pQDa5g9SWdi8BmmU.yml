@@ -1,0 +1,101 @@
+name: Upstart Faith
+folder: 7aHzyuep4fTm6Rni
+sort: 9400000
+pages:
+  - name: Upstart Faith
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Upstart Faith</h1><div>
+
+        <p>There’s a relatively new religion in the community which is rapidly gaining power. It
+        might be a sectarian offshoot of a major faith, the unique product of a new prophet, or an
+        outside faith backed by wealthy and powerful foreign supporters. Depending on the demands
+        made on believers, the new faith may be a matter of concern only to the existing clergy, or
+        it might be a major flashpoint for conflict in the community.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>False prophet gathering thralls, Hostile native cleric with dark plans, Outside
+        manipulator profiting by the strife</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Sincere new priest, Local trying to keep out of the crossfire, Existing cleric trying to
+        make peace</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The faith has very different teachings for inner and outer members, The secular
+        leadership backs the new faith to weaken the existing temples, The faith has both
+        sympathetic and unpleasant traits</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Sacred relic of the new faith, Temple relic stolen by new convert to the faith, Tithe
+        offered up by wealthy new convert</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Hastily-made new temple, Now-empty existing shrine, Market with informal religious
+        segregation</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: BEbPoIHPNxz0Tatt
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!pQDa5g9SWdi8BmmU.BEbPoIHPNxz0Tatt'
+_id: pQDa5g9SWdi8BmmU
+_key: '!journal!pQDa5g9SWdi8BmmU'

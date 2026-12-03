@@ -1,0 +1,100 @@
+name: Devil Grove
+folder: CaiKDruIclfkrr97
+sort: 3200000
+pages:
+  - name: Devil Grove
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Devil Grove</h1><div>
+
+        <p>While not a full-fledged arratu, there’s a glade or zone within the hex that’s infested
+        with Outsider flora and fauna. Beasts from within prowl the surrounding area, though some
+        circumstance is preventing the glade from growing at a very rapid pace. Some ancient
+        Outsider device may be causing the glade, or it might be the tiny remnant of some ancient
+        wasteland that’s shrunken with time and the constraint of the Legacy.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Hideous Outsider predator, Blighted warchief hiding in the grove, Ancient Outsider
+        maintaining the grove</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hard-pressed pioneer, Local hunter harried by the beasts, Adventurer seeking the grove’s
+        cause</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Local rustics sacrifice to the grove to placate its denizens, The grove is valued as a
+        natural defense against a neighboring threat, Exiles and criminals seek refuge there</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Precious byproduct of alien life, Outsider relic in the heart of the grove, Valuable
+        goods on a victim of the beasts</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Glen swollen with uncanny life, Windy vale streaked with plumes of alien air, Shore of a
+        pond full of some noxious chemical</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: tyHdQeMIqZ3aKP3E
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!GhKNFOWgAapObmWZ.tyHdQeMIqZ3aKP3E'
+_id: GhKNFOWgAapObmWZ
+_key: '!journal!GhKNFOWgAapObmWZ'

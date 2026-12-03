@@ -1,0 +1,101 @@
+name: Lost Purpose
+folder: ULiE1cn3LfEFzo6n
+sort: 5400000
+pages:
+  - name: Lost Purpose
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Lost Purpose</h1><div>
+
+        <p>The court’s original formation revolved around a particular duty or role that has long
+        since been forgotten. This may be a metaphorical forgetting, like a idealistic young
+        businessman turning to coldhearted avarice, or it may be a literal loss of some ancient
+        charge or consecrated role. This forgetting may have left the court with ancestral
+        obligations they no longer understand, or resources they no longer use in the intended
+        way.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Leader wholly absorbed in their own ambitions, Outsider made hostile by the court’s
+        failure to do their duty, Enemy who prospers by their forgetting</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Earnest historian who knows the truth, Last stubborn upholder of the role, Petitioner
+        who needs them to do their old duty</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The purpose was a vile and terrible one, Their current prosperity depends on ignoring
+        the purpose, The consequences of their forgetting are going to be dire</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Proof of their original purpose, Potent artifact meant to aid their role, Treasure once
+        given to them in repayment for their work</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Forgotten chamber for the duty, Lost site of importance, Place damaged by the
+        forgetting</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: TqWxCv06SpGrl4VS
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!Y8oytJUFzqADhImP.TqWxCv06SpGrl4VS'
+_id: Y8oytJUFzqADhImP
+_key: '!journal!Y8oytJUFzqADhImP'

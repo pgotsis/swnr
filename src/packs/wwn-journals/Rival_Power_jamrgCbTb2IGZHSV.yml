@@ -1,0 +1,102 @@
+name: Rival Power
+folder: ULiE1cn3LfEFzo6n
+sort: 8400000
+pages:
+  - name: Rival Power
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Rival Power</h1><div>
+
+        <p>The official hierarchy of the court is being challenged by a second power source within
+        the organization, one strong enough to stymie its official lord. This may be a faction
+        formed by a powerful lord, a charismatic religious faction, an intrusive consul of a
+        superior power, or an impatient heir with too many friends. Neither power source can act
+        freely while the other exists, but destroying the rival may bring down the court in the
+        process.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Unofficial pretender to the rulership, Secretive kingmaker, Incompetent leader with
+        strong help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Court member trying to make peace, Victim of the rival factions’ infighting,
+        Disillusioned former backer of a faction</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The rival power has a very good but also very self-interested reason to seek control,
+        The rival power has all the most competent people, The legitimate lord will bring down the
+        court with him if he’s overthrown</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Tokens of legitimate authority, Blackmail sufficient to ruin a faction, Resources
+        suborned by a faction</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Unofficial throne room of the rival faction, Court offices split into different groups,
+        Unnaturally well-fortified country estate of a faction</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: kYRNcksIYzsP6L8H
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!jamrgCbTb2IGZHSV.kYRNcksIYzsP6L8H'
+_id: jamrgCbTb2IGZHSV
+_key: '!journal!jamrgCbTb2IGZHSV'

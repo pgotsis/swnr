@@ -1,0 +1,100 @@
+name: Unique Product
+folder: 7aHzyuep4fTm6Rni
+sort: 9200000
+pages:
+  - name: Unique Product
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Unique Product</h1><div>
+
+        <p>The community produces something unique, a good or service that cannot be had anywhere
+        else in the kingdom. This may be due to some unique resource found only there, or some
+        carefully-guarded craft, or it may be a special service that can only be provided by the
+        locals, who are somehow unique in their forms or abilities.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Magnate forcing more production at a grim cost, Ruler demanding more tribute, Rival
+        saboteur planning to turn the product dangerous</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Naive but superbly talented artisan, Innovator seeking to improve the product, Outside
+        trader trying to protect their deal</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The product involves a vile component that outsiders can’t accept handling, The product
+        is extremely useful to very unpleasant entities, Multiple rulers claim rights over the
+        community</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>A cache of the product, The secret method of its production, Valuable components used to
+        make the product</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Factory full of busy creators, Resource extraction field where a vital component is
+        gathered, Market crowded with traders from far places</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: Oikjs21mLmrLVFAw
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!efUiI9K8TSdDiFvx.Oikjs21mLmrLVFAw'
+_id: efUiI9K8TSdDiFvx
+_key: '!journal!efUiI9K8TSdDiFvx'

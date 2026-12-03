@@ -1,0 +1,102 @@
+name: Trade Hub
+folder: 7aHzyuep4fTm6Rni
+sort: 9000000
+pages:
+  - name: Trade Hub
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Trade Hub</h1><div>
+
+        <p>The site is a major trade hub, connecting several important cities or resource production
+        areas. It’s probably at an important river juncture, ancient crossroads, or occupying the
+        only safe path through some perilous wilderness. Its position may be important enough that
+        it can survive on trade alone, despite being unable to feed itself with the surrounding
+        land. Such hubs are usually heavily garrisoned by the lord who profits from their tariffs
+        and taxes.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cheating merchant prince, Corrupt judge or trade official, Grasping ruler with heavy
+        taxes</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Confused foreigner with strange ways, Dealer in some vital adventuring good, Exotic
+        stranger in need of help</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The locals trade with Outsiders or other entities normally shunned by humans, The
+        merchants effectively rule the city, There are pockets of exotic cultures found nowhere else
+        in the kingdom</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Precious goods not produced in this land, Map to some fabulous foreign treasure, Gift
+        intended for a local ruler</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Bazaar full of alien speech, Caravansary built in a foreign fashion, Palace of
+        conspicuous opulence</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: aOXhPedvGh70CU1Y
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ekrIMaVPQlv1gP1D.aOXhPedvGh70CU1Y'
+_id: ekrIMaVPQlv1gP1D
+_key: '!journal!ekrIMaVPQlv1gP1D'

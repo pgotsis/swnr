@@ -1,0 +1,99 @@
+name: Cultural Center
+folder: 7aHzyuep4fTm6Rni
+sort: 1600000
+pages:
+  - name: Cultural Center
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Cultural Center</h1><div>
+
+        <p>The community produces some wonderful cultural artifact or trains famous artists. The
+        product might be some exceptional cloth, or artistic luxury good, or the scholarly fruits of
+        a famous academy. Trained artists might be students of a particular school, or the
+        apprentices of the current masters of a long artistic tradition who dwell here.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Master artist who suffers no rivals, "Visionary" who wants to tear down the old art for
+        their own new one, Merchant who is trying to control the production for profit</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Ambitious young artist of profound talent, Wild genius of very difficult temperament,
+        Aged master proud of his tradition</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The art requires resources that are running low, Some other group is cheaply and poorly
+        mimicking the art, Their main market has somehow been cut off</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>A famous and ancient work of art, An art object made of some priceless substance, An art
+        object encoded with a precious secret</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Busy studio or academy hall, Mercantile emporium where the cultural products are traded,
+        Renegade artist's hovel</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: aZknqPglNfPo4z4D
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!78BOxVbHsUhP36Ox.aZknqPglNfPo4z4D'
+_id: 78BOxVbHsUhP36Ox
+_key: '!journal!78BOxVbHsUhP36Ox'

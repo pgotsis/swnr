@@ -1,0 +1,101 @@
+name: Spatial Flux
+folder: fZLwKYVkEerTLbJK
+sort: 9000000
+pages:
+  - name: Spatial Flux
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Spatial Flux</h1><div>
+
+        <p>Space within the ruin has been folded, altered, or corrupted in some way, either by
+        ancient magics, inauspicious geomancy, the depredations of a dimensional monster, failed
+        Workings, fumbled sorcery, or some other woe. Some creatures may use the curdled space as a
+        refuge from their enemies, while others might use it as a gate to some stranger and more
+        terrible place.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Transdimensional abomination, Mad sorcerer making things worse, Obsessive seeker of some
+        hidden grail within the spatial maze</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Friendly xenodimensional, Adventurer lost and trapped within the place, Local citizen
+        accidentally caught in a warp</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The destinations of the warps can be controlled from within the ruin, The place’s
+        architecture is only physically possible with spatial distortions, The warps lead to
+        different times as well as places</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Relic that creates or influences warps, Treasure shifted here from an alternate place or
+        world, Wealth physically duplicated by the warps</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Escher-like room, Chamber with physical locations split over vast differences,
+        Featureless hall that really never ends</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: YtQvCtRQ3w005Qdl
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!DNwdmxZFAahIiK1e.YtQvCtRQ3w005Qdl'
+_id: DNwdmxZFAahIiK1e
+_key: '!journal!DNwdmxZFAahIiK1e'

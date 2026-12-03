@@ -1,0 +1,100 @@
+name: Useless Treasure
+folder: fZLwKYVkEerTLbJK
+sort: 9800000
+pages:
+  - name: Useless Treasure
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Useless Treasure</h1><div>
+
+        <p>The ruin was once a carefully-guarded storehouse of some substance or information that
+        was priceless at the time but is now largely worthless. Obscure materials, Outsider goods of
+        no present use, exotic matter fashioned by sorcery and of forgotten purposes, and critical
+        intelligence on empires long since dust might all be found here.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Tireless immortal guardian, Brutally relentless treasure seeker, Maddened sorcerer
+        trying to unlock the “real value” of the treasure</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Mistakenly optimistic adventurer, Seeker with a lost key to the wards, Native denizen
+        who knows the treasure is worthless</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The natives may prize the stuff even if the world outside doesn’t, The treasure really
+        is valuable to the very few who know how to use it, The useless treasure is cased with
+        then-useless material that is priceless now</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Tremendously well-guarded dross, Text showing how to use the treasure, Key for
+        suppressing the treasure’s security system</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Vast vault full of garbage, Guard post manned by undying watchers, Ancient luxury area
+        featuring the material or the wealth it brought them</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: hZA2vwa15jNtPJ0i
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!hTPHs0HSt9qcpng6.hZA2vwa15jNtPJ0i'
+_id: hTPHs0HSt9qcpng6
+_key: '!journal!hTPHs0HSt9qcpng6'

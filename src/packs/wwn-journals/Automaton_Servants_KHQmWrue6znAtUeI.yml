@@ -1,0 +1,102 @@
+name: Automaton Servants
+folder: fZLwKYVkEerTLbJK
+sort: 600000
+pages:
+  - name: Automaton Servants
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Automaton Servants</h1><div>
+
+        <p>The ruin is still staffed by automaton servants or other immortal minions. Aside from
+        obviously robotic servitors, magical golems, bound spirits, undead thralls, uplifted beasts,
+        or other subject species might be found here. Such minions are usually magically bound to
+        their roles, which may be causing them significant problems if their roles can no longer be
+        carried out. It’s possible that some of them have reinterpreted their roles into something
+        they can do, whether or not it’s something they should do.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Cruel immortal artificer, Automaton leader gone mad, Outsider seeking to suborn them to
+        their sinister service</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Helpful automaton minion, Fascinated outside investigator, Local native who fears the
+        minions</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>Scrapped automatons are worth a great deal, The automatons are needed to maintain the
+        ruin’s basic physical stability, The automatons have merged with or been altered by some
+        outside power</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Command key for the automatons, Cache of valuable spare parts, Item they desperately
+        need in order to fulfill their function</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Automaton maintenance area, Bank of unmoving figures, Place of endless automaton
+        toil</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: eVxTIjdngFAc5xLN
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!KHQmWrue6znAtUeI.eVxTIjdngFAc5xLN'
+_id: KHQmWrue6znAtUeI
+_key: '!journal!KHQmWrue6znAtUeI'

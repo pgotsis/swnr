@@ -1,0 +1,100 @@
+name: Warring Council
+folder: 7aHzyuep4fTm6Rni
+sort: 9600000
+pages:
+  - name: Warring Council
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Warring Council</h1><div>
+
+        <p>There’s more than one leader in the community, but at least some of them are at each
+        other’s throats. It might be a conflict between formal leadership and informal authorities,
+        or it could be a struggle among civil officials. Their interests might diverge sharply, or
+        it could be a personal grudge that’s boiled over. Outside threats and internal problems are
+        likely being ignored until the power struggle is resolved.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Shadowy kingmaker bent on breaking resistance, Megalomaniacal new leader, “Owned” leader
+        forced to fight for his backers</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Neutral leader seeking a resolution, Outside investigator looking to understand the
+        situation, Local suffering from some trouble that’s being ignored</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The most capable leader is also most at fault, The struggle is being incited by an
+        outside rival, They’re arguing over a problem that seems insoluble</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Blackmail on a leader, Treasure being fought over, Item that would resolve the
+        struggle</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Now-abandoned council room, Site of a steadily-increasing problem, Tavern stronghold of
+        one of the combatants</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: krZnx8gxLrkxycHj
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!k1c9OrJZ3rMkh7Qc.krZnx8gxLrkxycHj'
+_id: k1c9OrJZ3rMkh7Qc
+_key: '!journal!k1c9OrJZ3rMkh7Qc'

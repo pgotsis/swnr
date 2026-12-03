@@ -1,0 +1,100 @@
+name: Population Boom
+folder: 7aHzyuep4fTm6Rni
+sort: 7000000
+pages:
+  - name: Population Boom
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Population Boom</h1><div>
+
+        <p>A vast influx of newcomers has recently rushed into the community. They may have been
+        drawn by economic opportunities, or fled some pursuing peril, or been forcibly moved there
+        by a ruler who wanted to dilute the existing native cohesion. The natives may not have the
+        resources or opportunities to integrate these newcomers, and it may be that the new
+        population has no desire to stay longer than is necessary.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Viciously xenophobic grandee, Newcomer leader who despises the locals and their ways,
+        Grasping merchant exploiting one or both groups</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Local trying to bridge differences, Newcomer trying to make a new life, Local official
+        trying to keep the peace</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The newcomers act like conquerors, Their cultures are extremely imiscible, The natives
+        are now highly dependent on newcomer industry</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Precious relic brought by the newcomers, Loot confiscated or extracted from the
+        newcomers, Riches earned from newcomer labor</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Jarringly different newcomer quarter, Market with informally segregated areas, Tavern
+        welcoming to only one group</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: ZtOdrBtdLF06XT0y
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!waNcziYEapr1M1AY.ZtOdrBtdLF06XT0y'
+_id: waNcziYEapr1M1AY
+_key: '!journal!waNcziYEapr1M1AY'

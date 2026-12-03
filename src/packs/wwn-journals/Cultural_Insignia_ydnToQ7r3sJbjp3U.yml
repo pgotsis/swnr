@@ -1,0 +1,100 @@
+name: Cultural Insignia
+folder: ULiE1cn3LfEFzo6n
+sort: 1600000
+pages:
+  - name: Cultural Insignia
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Cultural Insignia</h1><div>
+
+        <p>The court produces some famously revered cultural product, such as literature, poetry,
+        painting, sculpture, music, dance, or other art form. Their members may have a direct
+        tradition of production, or they may be the critical patrons of a tradition of artists or a
+        school that produces the product. The product wins them respect among the cultured, and many
+        would be glad to assist them in exchange for the luster of association.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Ruler who would crush rival schools, Chief artist gone mad with jealousy or megalomania,
+        Rival artist determined to destroy the tradition</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Earnest young artistic genius, Poor court member determined to patronize as best they
+        can, Unworldly aesthete concerned only with art</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The art has actual magical powers when wellmade, The art encourages or glorifies some
+        reprehensible cause, The artists are savagely factional in their different schools</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Lost legendary work of art, Proof that a famed piece of art is a forgery of the
+        original, Hidden masterwork of a dead genius</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Salon dedicated to appreciating the art, Workshop where the art is made, Grand public
+        structure adorned with the art</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 7LQRnCUsYwXguBbh
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!ydnToQ7r3sJbjp3U.7LQRnCUsYwXguBbh'
+_id: ydnToQ7r3sJbjp3U
+_key: '!journal!ydnToQ7r3sJbjp3U'

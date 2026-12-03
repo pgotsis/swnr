@@ -1,0 +1,101 @@
+name: Military Outpost
+folder: CaiKDruIclfkrr97
+sort: 5400000
+pages:
+  - name: Military Outpost
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Military Outpost</h1><div>
+
+        <p>There’s a military post located in this wilderness, one planted by an interested
+        government, community, religion, or mercantile group. It may be guarding a trail through the
+        wilds, monitoring dangerous natives, acting as a tripwire against invasion, or be a
+        punishment post for troublesome officers. The outpost is likely to be reliant on regular
+        shipments of goods. Sufficiently large outposts often form the nucleus of a pioneer
+        settlement.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Brutal martinet commander, Wrathful native leader, Crime boss who’s suborned the
+        isolated post</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Hard-used military scout, Pioneer searching for help, Native leader looking for
+        allies</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>The outpost has sparked a dispute with a bordering polity, The post is so isolated it’s
+        effectively independent, The post has been abandoned or cut off by its patron and is in dire
+        need of supply</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Load of vital supplies, Pay for the soldiers, Weapon shipment craved by the natives</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Rough-hewn log fort, Piled stone strongpoint on a naturally-defensible site, Tall wooden
+        tower looking over the countryside</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: IFXcJuaQ08vQ4qP8
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!zB5chaOEMzRcK8QK.IFXcJuaQ08vQ4qP8'
+_id: zB5chaOEMzRcK8QK
+_key: '!journal!zB5chaOEMzRcK8QK'

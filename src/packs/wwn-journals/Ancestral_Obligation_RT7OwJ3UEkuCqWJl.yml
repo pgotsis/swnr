@@ -1,0 +1,100 @@
+name: Ancestral Obligation
+folder: ULiE1cn3LfEFzo6n
+sort: 400000
+pages:
+  - name: Ancestral Obligation
+    type: text
+    title:
+      show: false
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h1>Ancestral Obligation</h1><div>
+
+        <p>The court was impressed with some great task, duty, or role by its founder, and much of
+        its influence or moral authority hinges on continuing to carry out that task. Its traditions
+        and structure revolve around being able to carry out the work. Failure means disgrace and
+        perhaps tangible penalties as old pacts are broken. Aside from this, neglecting the duty may
+        result in other negative consequences, perhaps to parties other than the court itself.</p>
+
+        <table style="border-color:#34495e;border-style:solid;margin-left:auto;margin-right:auto"
+        border="5">
+
+        <tbody>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>E</strong></td>
+
+        <td>Schemer who’d profit by the duty’s disruption, Rebel who hates the duty and care nothing
+        for the consequences, Tyrannical leader who forces others to bear the duty’s cost</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>F</strong></td>
+
+        <td>Grimly-determined keeper, Sympathetic member who suffers from the work, Outsider
+        desperately reliant on the work being done well</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>C</strong></td>
+
+        <td>No one fully understands the duty’s meaning any more, The duty comes at a terrible cost,
+        Recent calamity has left them too weak for the work</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>T</strong></td>
+
+        <td>Vital tool for carrying out the job, Ancient payment for the work, Key to lifting the
+        burden</td>
+
+        </tr>
+
+        <tr>
+
+        <td style="text-align:center;width:5.1793%"><strong>P</strong></td>
+
+        <td>Ancient work-chamber, Hall emblazoned with symbols of the work, Training hall for
+        carrying on the work</td>
+
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        </div>
+    _stats:
+      coreVersion: '13.342'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: N7202werUZ7R38Tt
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    category: null
+    _key: '!journal.pages!RT7OwJ3UEkuCqWJl.N7202werUZ7R38Tt'
+_id: RT7OwJ3UEkuCqWJl
+_key: '!journal!RT7OwJ3UEkuCqWJl'
